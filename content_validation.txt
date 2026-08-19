@@ -1,5 +1,0 @@
-/home/user/workspace/espanol-peru/data/saludos.json: lessons=5, unique_vocab_entries=41, total_vocab_entries=41
-/home/user/workspace/espanol-peru/data/supervivencia.json: lessons=5, unique_vocab_entries=41, total_vocab_entries=41
-/home/user/workspace/espanol-peru/data/preguntas.json: lessons=5, unique_vocab_entries=40, total_vocab_entries=40
-cross_unit_duplicate_vocab_entries={}
-errors=[]

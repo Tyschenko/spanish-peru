@@ -124,7 +124,7 @@ function renderCourse() {
       <div class="hero__nums">
         <div class="hero__num"><b>${done}/${lessons.length}</b><span>уроков</span></div>
         <div class="hero__num"><b>${known}</b><span>слов в памяти</span></div>
-        <div class="hero__num"><b>${ITEMS.size}</b><span>всего в курсе</span></div>
+        <div class="hero__num"><b>${ITEMS.size}</b><span>слов и фраз</span></div>
       </div>
       ${nextUpButton(lessons)}
     </section>
@@ -284,15 +284,30 @@ function paintPb() {
   const q = norm(pbQuery);
   const list = document.getElementById('pbList');
   const groups = [];
+  // ранг: 0 — слово начинается с запроса, 1 — есть слово с этой основой, 2 — просто вхождение
+  const rank = (i) => {
+    if (!q) return 0;
+    for (const f of [norm(i.es), norm(i.ru)]) {
+      if (f.startsWith(q)) return 0;
+      if (f.split(' ').some((w) => w.startsWith(q))) return 1;
+    }
+    return 2;
+  };
   for (const u of COURSE.units) {
     if (pbUnit !== 'all' && pbUnit !== u.id) continue;
     for (const l of u.lessons) {
-      const items = [...l.words, ...l.sentences].filter(
-        (i) => !q || norm(i.es).includes(q) || norm(i.ru).includes(q)
-      );
-      if (items.length) groups.push({ title: `${u.title} · ${l.title}`, items });
+      const items = [...l.words, ...l.sentences]
+        .filter((i) => !q || norm(i.es).includes(q) || norm(i.ru).includes(q))
+        .sort((a, b) => rank(a) - rank(b));
+      if (items.length)
+        groups.push({
+          title: `${u.title} · ${l.title}`,
+          items,
+          rank: Math.min(...items.map(rank)),
+        });
     }
   }
+  groups.sort((a, b) => a.rank - b.rank);
   if (!groups.length) {
     list.innerHTML = `<div class="empty">${I.empty}<b>Ничего не нашлось</b><span>Попробуйте другое слово.</span></div>`;
     return;
@@ -603,16 +618,14 @@ function paintType(st) {
 function paintMatch(st) {
   const left = shuffle(st.items);
   const right = shuffle(st.items);
+  const cells = [];
+  for (let i = 0; i < st.items.length; i++) {
+    cells.push(`<button class="opt" data-side="l" data-k="${esc(left[i].key)}">${esc(left[i].es)}</button>`);
+    cells.push(`<button class="opt" data-side="r" data-k="${esc(right[i].key)}">${esc(right[i].ru)}</button>`);
+  }
   body().innerHTML = `<div class="fade">
       <div class="prompt">Соедините пары</div>
-      <div class="match" style="margin-top:var(--space-4)">
-        <div class="opts">${left
-          .map((i) => `<button class="opt" data-side="l" data-k="${esc(i.key)}">${esc(i.es)}</button>`)
-          .join('')}</div>
-        <div class="opts">${right
-          .map((i) => `<button class="opt" data-side="r" data-k="${esc(i.key)}">${esc(i.ru)}</button>`)
-          .join('')}</div>
-      </div>
+      <div class="match" style="margin-top:var(--space-4)">${cells.join('')}</div>
     </div>`;
   let pick = null;
   let left_ = st.items.length;

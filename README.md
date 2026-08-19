@@ -34,7 +34,7 @@ git push -u origin main
 
 ## Правка контента
 
-Уроки лежат в `data/<юнит>.json`. После правки:
+Уроки лежат в `data/<юнит>.json` (формат описан в `docs/CONTENT_SPEC.md`). После правки:
 
 ```bash
 python3 build.py     # пересобирает data/course.json и проверяет дубли/лексику
