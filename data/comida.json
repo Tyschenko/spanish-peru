@@ -1,0 +1,392 @@
+{
+  "id": "comida",
+  "title": "Еда и напитки",
+  "subtitle": "Частые продукты, напитки и блюда в перуанском меню",
+  "lessons": [
+    {
+      "id": "comida-1",
+      "title": "Продукты в меню",
+      "note": "В Перу говорят «la papa» и «la palta». Эти слова часто встретятся и в простых блюдах, и в гарнирах.",
+      "vocab": [
+        {
+          "es": "el pollo",
+          "ru": "курица"
+        },
+        {
+          "es": "la carne",
+          "ru": "мясо"
+        },
+        {
+          "es": "el pescado",
+          "ru": "рыба"
+        },
+        {
+          "es": "el arroz",
+          "ru": "рис"
+        },
+        {
+          "es": "la papa",
+          "ru": "картофель",
+          "hint": "в Перу говорят la papa, не la patata"
+        },
+        {
+          "es": "la palta",
+          "ru": "авокадо",
+          "hint": "в Перу говорят la palta, не aguacate"
+        },
+        {
+          "es": "el huevo",
+          "ru": "яйцо"
+        },
+        {
+          "es": "la sopa",
+          "ru": "суп"
+        },
+        {
+          "es": "la ensalada",
+          "ru": "салат"
+        },
+        {
+          "es": "el pan",
+          "ru": "хлеб"
+        },
+        {
+          "es": "el queso",
+          "ru": "сыр"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "El pollo con arroz está rico.",
+          "ru": "Курица с рисом вкусная."
+        },
+        {
+          "es": "La carne está bien cocida.",
+          "ru": "Мясо хорошо прожарено."
+        },
+        {
+          "es": "¿El pescado viene con papa?",
+          "ru": "Рыба подаётся с картофелем?"
+        },
+        {
+          "es": "Quiero palta y huevo.",
+          "ru": "Я хочу авокадо и яйцо."
+        },
+        {
+          "es": "La sopa trae queso.",
+          "ru": "В супе есть сыр."
+        },
+        {
+          "es": "Una ensalada con pan, por favor.",
+          "ru": "Салат с хлебом, пожалуйста."
+        },
+        {
+          "es": "¿Hay arroz con pollo?",
+          "ru": "Есть рис с курицей?"
+        },
+        {
+          "es": "¿La papa viene con ensalada?",
+          "ru": "Картофель подаётся с салатом?"
+        }
+      ]
+    },
+    {
+      "id": "comida-2",
+      "title": "Напитки",
+      "note": "«Chicha morada» — безалкогольный сладкий напиток из фиолетовой кукурузы. Вода без газа — «agua sin gas».",
+      "vocab": [
+        {
+          "es": "el agua sin gas",
+          "ru": "негазированная вода"
+        },
+        {
+          "es": "el agua con gas",
+          "ru": "газированная вода"
+        },
+        {
+          "es": "el jugo",
+          "ru": "сок",
+          "hint": "в Перу говорят el jugo, не zumo"
+        },
+        {
+          "es": "el café",
+          "ru": "кофе"
+        },
+        {
+          "es": "el té",
+          "ru": "чай"
+        },
+        {
+          "es": "la cerveza",
+          "ru": "пиво"
+        },
+        {
+          "es": "el vino",
+          "ru": "вино"
+        },
+        {
+          "es": "la limonada",
+          "ru": "лимонад"
+        },
+        {
+          "es": "la chicha morada",
+          "ru": "чича морада, напиток из фиолетовой кукурузы"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Agua sin gas, por favor.",
+          "ru": "Негазированную воду, пожалуйста."
+        },
+        {
+          "es": "Agua con gas, por favor.",
+          "ru": "Газированную воду, пожалуйста."
+        },
+        {
+          "es": "Un jugo de naranja.",
+          "ru": "Апельсиновый сок."
+        },
+        {
+          "es": "Un café y un té.",
+          "ru": "Один кофе и один чай."
+        },
+        {
+          "es": "Una cerveza, por favor.",
+          "ru": "Одно пиво, пожалуйста."
+        },
+        {
+          "es": "Una copa de vino.",
+          "ru": "Бокал вина."
+        },
+        {
+          "es": "Una limonada sin azúcar.",
+          "ru": "Лимонад без сахара."
+        },
+        {
+          "es": "La chicha morada está fría.",
+          "ru": "Чича морада холодная."
+        }
+      ]
+    },
+    {
+      "id": "comida-3",
+      "title": "Завтрак и простая еда",
+      "note": "«Almuerzo» — обед, а «cena» — ужин. Если проголодались между делами, сэндвич и фрукту легко найти почти везде.",
+      "vocab": [
+        {
+          "es": "el desayuno",
+          "ru": "завтрак"
+        },
+        {
+          "es": "el almuerzo",
+          "ru": "обед"
+        },
+        {
+          "es": "la cena",
+          "ru": "ужин"
+        },
+        {
+          "es": "el sándwich",
+          "ru": "сэндвич"
+        },
+        {
+          "es": "la fruta",
+          "ru": "фрукты, фрукт"
+        },
+        {
+          "es": "el postre",
+          "ru": "десерт"
+        },
+        {
+          "es": "el helado",
+          "ru": "мороженое"
+        },
+        {
+          "es": "tener hambre",
+          "ru": "быть голодным"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "El desayuno empieza temprano.",
+          "ru": "Завтрак начинается рано."
+        },
+        {
+          "es": "El almuerzo incluye sopa.",
+          "ru": "В обед входит суп."
+        },
+        {
+          "es": "La cena es más ligera.",
+          "ru": "Ужин легче."
+        },
+        {
+          "es": "Quiero un sándwich de pollo.",
+          "ru": "Я хочу сэндвич с курицей."
+        },
+        {
+          "es": "La fruta está muy fresca.",
+          "ru": "Фрукты очень свежие."
+        },
+        {
+          "es": "El postre viene después.",
+          "ru": "Десерт будет потом."
+        },
+        {
+          "es": "Un helado, por favor.",
+          "ru": "Мороженое, пожалуйста."
+        },
+        {
+          "es": "Tengo hambre ahora.",
+          "ru": "Я сейчас голоден/голодна."
+        }
+      ]
+    },
+    {
+      "id": "comida-4",
+      "title": "Вкус и состояние блюда",
+      "note": "«Rico» — самое обычное «вкусно». «Crudo» полезно знать для рыбы и мяса: это значит «сырой».",
+      "vocab": [
+        {
+          "es": "rico",
+          "ru": "вкусный"
+        },
+        {
+          "es": "sabroso",
+          "ru": "очень вкусный, ароматный"
+        },
+        {
+          "es": "picante",
+          "ru": "острый"
+        },
+        {
+          "es": "dulce",
+          "ru": "сладкий"
+        },
+        {
+          "es": "salado",
+          "ru": "солёный"
+        },
+        {
+          "es": "frío",
+          "ru": "холодный"
+        },
+        {
+          "es": "caliente",
+          "ru": "горячий"
+        },
+        {
+          "es": "crudo",
+          "ru": "сырой"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Está rico y sabroso.",
+          "ru": "Это вкусно и ароматно."
+        },
+        {
+          "es": "¿Es muy picante?",
+          "ru": "Это очень острое?"
+        },
+        {
+          "es": "El postre está dulce.",
+          "ru": "Десерт сладкий."
+        },
+        {
+          "es": "Está demasiado salado.",
+          "ru": "Это слишком солёное."
+        },
+        {
+          "es": "El jugo está frío.",
+          "ru": "Сок холодный."
+        },
+        {
+          "es": "El café está caliente.",
+          "ru": "Кофе горячий."
+        },
+        {
+          "es": "El pescado está crudo.",
+          "ru": "Рыба сырая."
+        },
+        {
+          "es": "Está rico, no muy dulce.",
+          "ru": "Вкусно, не слишком сладко."
+        }
+      ]
+    },
+    {
+      "id": "comida-5",
+      "title": "Частые перуанские блюда",
+      "note": "Это названия, которые часто бывают в меню. «Menú del día» обычно означает дневной комплексный обед.",
+      "vocab": [
+        {
+          "es": "el ceviche",
+          "ru": "севиче"
+        },
+        {
+          "es": "el lomo saltado",
+          "ru": "ломо сальтадо, мясо с овощами"
+        },
+        {
+          "es": "el pollo a la brasa",
+          "ru": "курица на гриле"
+        },
+        {
+          "es": "la causa",
+          "ru": "кауса, картофельная закуска"
+        },
+        {
+          "es": "el ají de gallina",
+          "ru": "ахи-де-гаина, курица в соусе"
+        },
+        {
+          "es": "el menú del día",
+          "ru": "комплексный обед дня"
+        },
+        {
+          "es": "la entrada",
+          "ru": "закуска, первое блюдо"
+        },
+        {
+          "es": "el segundo",
+          "ru": "основное блюдо",
+          "hint": "в перуанском menú так называют основное блюдо после закуски или супа"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "El ceviche está muy fresco.",
+          "ru": "Севиче очень свежее."
+        },
+        {
+          "es": "Quiero un lomo saltado.",
+          "ru": "Я хочу ломо сальтадо."
+        },
+        {
+          "es": "Pollo a la brasa, por favor.",
+          "ru": "Курицу на гриле, пожалуйста."
+        },
+        {
+          "es": "La causa lleva papa.",
+          "ru": "В каусе есть картофель."
+        },
+        {
+          "es": "El ají de gallina pica.",
+          "ru": "Ахи-де-гайина острое."
+        },
+        {
+          "es": "¿Cuál es el menú del día?",
+          "ru": "Какой сегодня комплексный обед?"
+        },
+        {
+          "es": "De entrada, una sopa.",
+          "ru": "На закуску — суп."
+        },
+        {
+          "es": "El segundo viene con arroz.",
+          "ru": "Основное блюдо подаётся с рисом."
+        }
+      ]
+    }
+  ]
+}

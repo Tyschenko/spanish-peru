@@ -1,0 +1,114 @@
+{
+  "id": "hotel",
+  "title": "Отель и жильё",
+  "subtitle": "Заселиться, решить проблему с номером и уверенно спросить совета",
+  "lessons": [
+    {
+      "id": "hotel-1",
+      "title": "Заселение",
+      "note": "На стойке регистрации достаточно назвать бронь и показать паспорт. A nombre de ставят перед вашим именем или фамилией.",
+      "vocab": [
+        {"es": "la reserva", "ru": "бронирование"},
+        {"es": "a nombre de", "ru": "на имя"},
+        {"es": "el pasaporte", "ru": "паспорт"},
+        {"es": "la llave", "ru": "ключ"},
+        {"es": "el desayuno", "ru": "завтрак"},
+        {"es": "incluido", "ru": "включённый"},
+        {"es": "registrarse", "ru": "зарегистрироваться, заселиться"},
+        {"es": "la recepción", "ru": "стойка регистрации"},
+        {"es": "la noche", "ru": "ночь"},
+        {"es": "confirmar", "ru": "подтвердить"},
+        {"es": "el departamento", "ru": "квартира", "hint": "так называют квартиру в Перу"}
+      ],
+      "phrases": [
+        {"es": "Tengo una reserva a nombre de Ana.", "ru": "У меня бронь на имя Аны."},
+        {"es": "Aquí tiene mi pasaporte.", "ru": "Вот мой паспорт."},
+        {"es": "¿El desayuno está incluido?", "ru": "Завтрак включён?"},
+        {"es": "Necesito la llave de habitación.", "ru": "Мне нужен ключ от номера."},
+        {"es": "Quiero confirmar una noche.", "ru": "Я хочу подтвердить одну ночь."},
+        {"es": "¿Dónde está la recepción?", "ru": "Где стойка регистрации?"},
+        {"es": "Voy a registrarme ahora.", "ru": "Я сейчас зарегистрируюсь."},
+        {"es": "La reserva es para el departamento.", "ru": "Бронь на квартиру."}
+      ]
+    },
+    {
+      "id": "hotel-2",
+      "title": "Номер и удобства",
+      "note": "Wi‑Fi в Перу часто произносят как уайфай. Если важна горячая вода, лучше проверить её сразу после заселения.",
+      "vocab": [
+        {"es": "la habitación", "ru": "номер, комната"},
+        {"es": "la toalla", "ru": "полотенце"},
+        {"es": "la ducha", "ru": "душ"},
+        {"es": "el wifi", "ru": "вайфай"},
+        {"es": "la clave", "ru": "пароль"},
+        {"es": "el aire acondicionado", "ru": "кондиционер"},
+        {"es": "la manta", "ru": "одеяло, плед"},
+        {"es": "el enchufe", "ru": "розетка"},
+        {"es": "la ventana", "ru": "окно"},
+        {"es": "limpiar", "ru": "убирать, чистить"}
+      ],
+      "phrases": [
+        {"es": "La habitación tiene buena ventana.", "ru": "В номере хорошее окно."},
+        {"es": "Necesito una toalla limpia.", "ru": "Мне нужно чистое полотенце."},
+        {"es": "¿Hay agua caliente en la ducha?", "ru": "В душе есть горячая вода?"},
+        {"es": "¿Cuál es la clave del wifi?", "ru": "Какой пароль от вайфая?"},
+        {"es": "El aire acondicionado está apagado.", "ru": "Кондиционер выключен."},
+        {"es": "Necesito un enchufe cerca.", "ru": "Мне нужна розетка рядом."},
+        {"es": "Quiero una manta adicional.", "ru": "Мне нужно дополнительное одеяло."},
+        {"es": "¿Puede limpiar la habitación?", "ru": "Можете убрать номер?"}
+      ]
+    },
+    {
+      "id": "hotel-3",
+      "title": "Просьбы и проблемы",
+      "note": "Для проблемы начните с no funciona или hace frío. Потом спокойно попросите поменять номер или оставить багаж.",
+      "vocab": [
+        {"es": "funcionar", "ru": "работать, функционировать"},
+        {"es": "frío", "ru": "холодно, холодный"},
+        {"es": "cambiar", "ru": "менять"},
+        {"es": "la maleta", "ru": "чемодан"},
+        {"es": "dejar", "ru": "оставлять"},
+        {"es": "reparar", "ru": "чинить"},
+        {"es": "el ruido", "ru": "шум"},
+        {"es": "sucio", "ru": "грязный"},
+        {"es": "temprano", "ru": "рано"},
+        {"es": "tarde", "ru": "поздно"}
+      ],
+      "phrases": [
+        {"es": "No funciona el aire acondicionado.", "ru": "Кондиционер не работает."},
+        {"es": "Hace frío en la habitación.", "ru": "В номере холодно."},
+        {"es": "¿Me puede cambiar de habitación?", "ru": "Можете поменять мне номер?"},
+        {"es": "¿A qué hora es el check-out?", "ru": "Во сколько выезд из отеля?"},
+        {"es": "¿Puedo dejar la maleta aquí?", "ru": "Можно оставить чемодан здесь?"},
+        {"es": "Hay ruido hasta muy tarde.", "ru": "До позднего времени шумно."},
+        {"es": "El baño está sucio.", "ru": "Ванная грязная."},
+        {"es": "¿Puede reparar la ducha temprano?", "ru": "Можете починить душ пораньше?"}
+      ]
+    },
+    {
+      "id": "hotel-4",
+      "title": "Что полезно спросить вокруг",
+      "note": "На стойке отеля охотно советуют место поесть и вызывают такси. Вопрос про безопасность вечером лучше задавать прямо.",
+      "vocab": [
+        {"es": "recomendar", "ru": "рекомендовать"},
+        {"es": "el lugar", "ru": "место"},
+        {"es": "comer", "ru": "есть, поесть"},
+        {"es": "seguro", "ru": "безопасный"},
+        {"es": "pedir", "ru": "просить, заказывать"},
+        {"es": "la zona", "ru": "район, зона"},
+        {"es": "caminar", "ru": "ходить пешком"},
+        {"es": "la calle", "ru": "улица"},
+        {"es": "tranquilo", "ru": "спокойный"},
+        {"es": "el barrio", "ru": "район"}
+      ],
+      "phrases": [
+        {"es": "¿Me recomienda un lugar para comer?", "ru": "Посоветуете место, где поесть?"},
+        {"es": "¿Es seguro caminar por la zona?", "ru": "Безопасно ходить по этому району?"},
+        {"es": "¿Me puede pedir un taxi?", "ru": "Можете вызвать мне такси?"},
+        {"es": "¿La calle está tranquila de noche?", "ru": "Улица ночью спокойная?"},
+        {"es": "El barrio parece muy tranquilo.", "ru": "Район кажется очень спокойным."},
+        {"es": "Quiero comer cerca del hotel.", "ru": "Я хочу поесть рядом с отелем."}
+      ]
+    }
+  ]
+}

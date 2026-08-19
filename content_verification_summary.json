@@ -1,0 +1,28 @@
+{
+  "verbos": {
+    "lessons": 5,
+    "unique_vocab": 44,
+    "json_valid": true
+  },
+  "construcciones": {
+    "lessons": 5,
+    "unique_vocab": 40,
+    "json_valid": true
+  },
+  "adjetivos": {
+    "lessons": 4,
+    "unique_vocab": 40,
+    "json_valid": true
+  },
+  "gente": {
+    "lessons": 4,
+    "unique_vocab": 41,
+    "json_valid": true
+  },
+  "problemas": {
+    "lessons": 5,
+    "unique_vocab": 42,
+    "json_valid": true
+  },
+  "cross_file_vocab_duplicates": []
+}

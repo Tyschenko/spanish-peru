@@ -1,0 +1,352 @@
+{
+  "id": "problemas",
+  "title": "Проблемы: здоровье, аптека, помощь",
+  "subtitle": "Сказать о симптомах, попросить помощь и объяснить срочную ситуацию",
+  "lessons": [
+    {
+      "id": "problemas-1",
+      "title": "Аптека и симптомы",
+      "note": "В аптеке начинайте с ¿tiene algo para...? и коротко назовите симптом. Это понятнее, чем пытаться описать диагноз.",
+      "vocab": [
+        {
+          "es": "la farmacia",
+          "ru": "аптека"
+        },
+        {
+          "es": "la pastilla",
+          "ru": "таблетка"
+        },
+        {
+          "es": "el dolor",
+          "ru": "боль"
+        },
+        {
+          "es": "la cabeza",
+          "ru": "голова"
+        },
+        {
+          "es": "el estómago",
+          "ru": "желудок"
+        },
+        {
+          "es": "la fiebre",
+          "ru": "температура; жар"
+        },
+        {
+          "es": "la diarrea",
+          "ru": "диарея"
+        },
+        {
+          "es": "la alergia",
+          "ru": "аллергия"
+        },
+        {
+          "es": "la tos",
+          "ru": "кашель"
+        },
+        {
+          "es": "la receta",
+          "ru": "рецепт врача"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Dónde hay una farmacia?",
+          "ru": "Где есть аптека?"
+        },
+        {
+          "es": "Necesito una pastilla para dolor.",
+          "ru": "Мне нужна таблетка от боли."
+        },
+        {
+          "es": "Me duele la cabeza.",
+          "ru": "У меня болит голова."
+        },
+        {
+          "es": "Me duele el estómago.",
+          "ru": "У меня болит живот."
+        },
+        {
+          "es": "Tengo fiebre y tos.",
+          "ru": "У меня температура и кашель."
+        },
+        {
+          "es": "¿Necesito receta para diarrea?",
+          "ru": "Мне нужен рецепт от диареи?"
+        },
+        {
+          "es": "Tengo una alergia.",
+          "ru": "У меня аллергия."
+        },
+        {
+          "es": "¿Tiene algo para el dolor?",
+          "ru": "У вас есть что-нибудь от боли?"
+        }
+      ]
+    },
+    {
+      "id": "problemas-2",
+      "title": "Мне плохо: врач и срочная помощь",
+      "note": "Если состояние серьёзное, скажите es urgente и попросите вызвать помощь. Говорите медленно и повторите ключевую фразу.",
+      "vocab": [
+        {
+          "es": "me siento mal",
+          "ru": "мне плохо"
+        },
+        {
+          "es": "un médico",
+          "ru": "врач"
+        },
+        {
+          "es": "urgente",
+          "ru": "срочно"
+        },
+        {
+          "es": "el hospital",
+          "ru": "больница"
+        },
+        {
+          "es": "la ambulancia",
+          "ru": "скорая помощь"
+        },
+        {
+          "es": "llamar a",
+          "ru": "позвонить; вызвать"
+        },
+        {
+          "es": "respirar",
+          "ru": "дышать"
+        },
+        {
+          "es": "emergencia",
+          "ru": "экстренная ситуация"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Me siento mal ahora.",
+          "ru": "Мне сейчас плохо."
+        },
+        {
+          "es": "Necesito un médico, por favor.",
+          "ru": "Мне нужен врач, пожалуйста."
+        },
+        {
+          "es": "Es urgente, llame al hospital.",
+          "ru": "Срочно, позвоните в больницу."
+        },
+        {
+          "es": "Llame una ambulancia, por favor.",
+          "ru": "Вызовите скорую, пожалуйста."
+        },
+        {
+          "es": "No puedo respirar bien.",
+          "ru": "Я не могу нормально дышать."
+        },
+        {
+          "es": "Es una emergencia urgente.",
+          "ru": "Это срочная экстренная ситуация."
+        }
+      ]
+    },
+    {
+      "id": "problemas-3",
+      "title": "Потерял или украли",
+      "note": "Perdí — когда вы потеряли вещь, me robaron — когда её украли. Сразу назовите предмет и попросите полицию.",
+      "vocab": [
+        {
+          "es": "perdí",
+          "ru": "я потерял(а)"
+        },
+        {
+          "es": "me robaron",
+          "ru": "у меня украли"
+        },
+        {
+          "es": "la policía",
+          "ru": "полиция"
+        },
+        {
+          "es": "el pasaporte",
+          "ru": "паспорт"
+        },
+        {
+          "es": "la mochila",
+          "ru": "рюкзак"
+        },
+        {
+          "es": "el celular",
+          "ru": "мобильный телефон"
+        },
+        {
+          "es": "la billetera",
+          "ru": "кошелёк"
+        },
+        {
+          "es": "denunciar",
+          "ru": "заявить в полицию"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Perdí mi pasaporte.",
+          "ru": "Я потерял(а) паспорт."
+        },
+        {
+          "es": "Me robaron la mochila.",
+          "ru": "У меня украли рюкзак."
+        },
+        {
+          "es": "Necesito llamar a la policía.",
+          "ru": "Мне нужно позвонить в полицию."
+        },
+        {
+          "es": "Perdí el celular ayer.",
+          "ru": "Я вчера потерял(а) телефон."
+        },
+        {
+          "es": "Me robaron la billetera.",
+          "ru": "У меня украли кошелёк."
+        },
+        {
+          "es": "Quiero denunciar el robo.",
+          "ru": "Я хочу заявить о краже."
+        }
+      ]
+    },
+    {
+      "id": "problemas-4",
+      "title": "Не работает и не получается",
+      "note": "No funciona подходит для техники и вещей, no anda часто услышите в Перу в том же смысле. После этого сразу попросите помощь: ¿me puede ayudar, por favor?.",
+      "vocab": [
+        {
+          "es": "no funciona",
+          "ru": "не работает"
+        },
+        {
+          "es": "no anda",
+          "ru": "не работает; не идёт"
+        },
+        {
+          "es": "se me perdió",
+          "ru": "у меня потерялось"
+        },
+        {
+          "es": "la batería",
+          "ru": "батарея"
+        },
+        {
+          "es": "el cargador",
+          "ru": "зарядное устройство"
+        },
+        {
+          "es": "la conexión",
+          "ru": "соединение; связь"
+        },
+        {
+          "es": "el ascensor",
+          "ru": "лифт"
+        },
+        {
+          "es": "la tarjeta",
+          "ru": "карта"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "La batería no funciona.",
+          "ru": "Батарея не работает."
+        },
+        {
+          "es": "El ascensor no anda.",
+          "ru": "Лифт не работает."
+        },
+        {
+          "es": "Se me perdió el cargador.",
+          "ru": "У меня потерялось зарядное устройство."
+        },
+        {
+          "es": "La conexión no funciona aquí.",
+          "ru": "Здесь не работает связь."
+        },
+        {
+          "es": "La tarjeta no funciona.",
+          "ru": "Карта не работает."
+        },
+        {
+          "es": "¿Me puede ayudar, por favor?",
+          "ru": "Можете мне помочь, пожалуйста?"
+        }
+      ]
+    },
+    {
+      "id": "problemas-5",
+      "title": "Важные пищевые ограничения",
+      "note": "Сообщите об аллергии и ограничениях сразу до заказа. Sin gluten и no tomo alcohol достаточно сказать без дополнительных объяснений.",
+      "vocab": [
+        {
+          "es": "alérgico a",
+          "ru": "аллергия на"
+        },
+        {
+          "es": "sin gluten",
+          "ru": "без глютена"
+        },
+        {
+          "es": "alcohol",
+          "ru": "алкоголь"
+        },
+        {
+          "es": "la carne",
+          "ru": "мясо"
+        },
+        {
+          "es": "los mariscos",
+          "ru": "морепродукты"
+        },
+        {
+          "es": "la leche",
+          "ru": "молоко"
+        },
+        {
+          "es": "vegetariano",
+          "ru": "вегетарианский; вегетарианец"
+        },
+        {
+          "es": "sin azúcar",
+          "ru": "без сахара"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Soy alérgico a los mariscos.",
+          "ru": "У меня аллергия на морепродукты."
+        },
+        {
+          "es": "No puedo comer carne.",
+          "ru": "Я не могу есть мясо."
+        },
+        {
+          "es": "No tomo alcohol nunca.",
+          "ru": "Я совсем не пью алкоголь."
+        },
+        {
+          "es": "Quiero comida sin gluten.",
+          "ru": "Я хочу еду без глютена."
+        },
+        {
+          "es": "No puedo tomar leche.",
+          "ru": "Я не могу пить молоко."
+        },
+        {
+          "es": "Soy vegetariano, por favor.",
+          "ru": "Я вегетарианец, пожалуйста."
+        },
+        {
+          "es": "Quiero café sin azúcar.",
+          "ru": "Я хочу кофе без сахара."
+        }
+      ]
+    }
+  ]
+}

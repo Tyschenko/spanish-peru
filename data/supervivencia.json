@@ -1,0 +1,361 @@
+{
+  "id": "supervivencia",
+  "title": "Выживание: минимум фраз",
+  "subtitle": "Короткие ответы, просьбы и фразы для понимания происходящего",
+  "lessons": [
+    {
+      "id": "supervivencia-1",
+      "title": "Да, нет и быстрые ответы",
+      "note": "Bueno — разговорное «хорошо, ладно», а está bien — «всё в порядке, подходит». Ya часто означает «уже» или «всё, готово» в зависимости от ситуации.",
+      "vocab": [
+        {
+          "es": "sí",
+          "ru": "да"
+        },
+        {
+          "es": "no",
+          "ru": "нет"
+        },
+        {
+          "es": "quizás",
+          "ru": "может быть"
+        },
+        {
+          "es": "bueno",
+          "ru": "хорошо, ладно"
+        },
+        {
+          "es": "está bien",
+          "ru": "хорошо, всё в порядке"
+        },
+        {
+          "es": "listo",
+          "ru": "готово"
+        },
+        {
+          "es": "ya",
+          "ru": "уже, всё"
+        },
+        {
+          "es": "perfecto",
+          "ru": "отлично"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Sí, está bien para mí.",
+          "ru": "Да, мне подходит."
+        },
+        {
+          "es": "No, gracias, todavía no.",
+          "ru": "Нет, спасибо, пока нет."
+        },
+        {
+          "es": "Quizás más tarde, por favor.",
+          "ru": "Может быть, позже, пожалуйста."
+        },
+        {
+          "es": "Bueno, vamos ahora.",
+          "ru": "Хорошо, пойдём сейчас."
+        },
+        {
+          "es": "Listo, ya terminé.",
+          "ru": "Готово, я уже закончил."
+        },
+        {
+          "es": "Perfecto, muchas gracias.",
+          "ru": "Отлично, большое спасибо."
+        }
+      ]
+    },
+    {
+      "id": "supervivencia-2",
+      "title": "Я не понимаю",
+      "note": "Если речь быстрая, сначала скажите No entiendo, затем попросите говорить медленнее. В Перу вопрос ¿Habla inglés? понятен и вежлив, но лучше сразу добавлять por favor при просьбе.",
+      "vocab": [
+        {
+          "es": "entender",
+          "ru": "понимать"
+        },
+        {
+          "es": "despacio",
+          "ru": "медленно"
+        },
+        {
+          "es": "más",
+          "ru": "более, ещё"
+        },
+        {
+          "es": "el inglés",
+          "ru": "английский язык"
+        },
+        {
+          "es": "la palabra",
+          "ru": "слово"
+        },
+        {
+          "es": "escuchar",
+          "ru": "слышать, слушать"
+        },
+        {
+          "es": "pronunciar",
+          "ru": "произносить"
+        },
+        {
+          "es": "significar",
+          "ru": "значить, означать"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "No entiendo, por favor.",
+          "ru": "Я не понимаю, пожалуйста."
+        },
+        {
+          "es": "¿Puede hablar más despacio?",
+          "ru": "Вы можете говорить помедленнее?"
+        },
+        {
+          "es": "¿Usted habla inglés?",
+          "ru": "Вы говорите по-английски?"
+        },
+        {
+          "es": "¿Puede repetir, por favor?",
+          "ru": "Вы можете повторить, пожалуйста?"
+        },
+        {
+          "es": "No escuché la palabra.",
+          "ru": "Я не расслышал слово."
+        },
+        {
+          "es": "¿Cómo se pronuncia esto?",
+          "ru": "Как это произносится?"
+        },
+        {
+          "es": "¿Qué significa esta palabra?",
+          "ru": "Что означает это слово?"
+        }
+      ]
+    },
+    {
+      "id": "supervivencia-3",
+      "title": "Я из России и учу испанский",
+      "note": "Фраза No hablo español сразу снижает ожидания от разговора. В Перу можно добавить estoy de visita en Perú: это ясно даёт понять, что вы турист и вам нужна простая речь.",
+      "vocab": [
+        {
+          "es": "el español",
+          "ru": "испанский язык"
+        },
+        {
+          "es": "el ruso",
+          "ru": "русский язык"
+        },
+        {
+          "es": "el idioma",
+          "ru": "язык"
+        },
+        {
+          "es": "la traducción",
+          "ru": "перевод"
+        },
+        {
+          "es": "Perú",
+          "ru": "Перу"
+        },
+        {
+          "es": "aprender",
+          "ru": "учить, изучать"
+        },
+        {
+          "es": "practicar",
+          "ru": "практиковать"
+        },
+        {
+          "es": "útil",
+          "ru": "полезный"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Cómo se llama esto en español?",
+          "ru": "Как это называется по-испански?"
+        },
+        {
+          "es": "¿Cómo se dice en ruso?",
+          "ru": "Как это сказать по-русски?"
+        },
+        {
+          "es": "No hablo español todavía.",
+          "ru": "Я пока не говорю по-испански."
+        },
+        {
+          "es": "Soy de Rusia, mucho gusto.",
+          "ru": "Я из России, приятно познакомиться."
+        },
+        {
+          "es": "Estoy de visita en Perú.",
+          "ru": "Я в Перу в гостях, я турист."
+        },
+        {
+          "es": "Quiero aprender frases útiles.",
+          "ru": "Я хочу выучить полезные фразы."
+        },
+        {
+          "es": "Practico español cada día.",
+          "ru": "Я практикую испанский каждый день."
+        },
+        {
+          "es": "¿Tiene la traducción al inglés?",
+          "ru": "У вас есть перевод на английский?"
+        }
+      ]
+    },
+    {
+      "id": "supervivencia-4",
+      "title": "Помогите: мне нужно, где находится",
+      "note": "Necesito — прямое и нормальное «мне нужно», когда нужна вещь или помощь. Для поиска места используйте busco, а где находится — ¿Dónde está…?",
+      "vocab": [
+        {
+          "es": "necesitar",
+          "ru": "нуждаться"
+        },
+        {
+          "es": "buscar",
+          "ru": "искать"
+        },
+        {
+          "es": "encontrar",
+          "ru": "находить"
+        },
+        {
+          "es": "cerca",
+          "ru": "близко, рядом"
+        },
+        {
+          "es": "lejos",
+          "ru": "далеко"
+        },
+        {
+          "es": "aquí",
+          "ru": "здесь"
+        },
+        {
+          "es": "allá",
+          "ru": "там"
+        },
+        {
+          "es": "la salida",
+          "ru": "выход"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Ayúdeme ahora, por favor.",
+          "ru": "Помогите мне сейчас, пожалуйста."
+        },
+        {
+          "es": "Necesito un taxi, por favor.",
+          "ru": "Мне нужно такси, пожалуйста."
+        },
+        {
+          "es": "Busco un baño cerca.",
+          "ru": "Я ищу туалет рядом."
+        },
+        {
+          "es": "¿Dónde está la farmacia?",
+          "ru": "Где находится аптека?"
+        },
+        {
+          "es": "No encuentro la salida.",
+          "ru": "Я не нахожу выход."
+        },
+        {
+          "es": "¿Está lejos de aquí?",
+          "ru": "Это далеко отсюда?"
+        },
+        {
+          "es": "Necesito ir allá.",
+          "ru": "Мне нужно идти туда."
+        }
+      ]
+    },
+    {
+      "id": "supervivencia-5",
+      "title": "Что вам ответят",
+      "note": "Ahorita в Перу может означать и «прямо сейчас», и «через минутку»: ориентируйтесь на ситуацию. Ya viene и un momentito обычно означают, что нужно немного подождать.",
+      "vocab": [
+        {
+          "es": "no hay",
+          "ru": "нет, не имеется"
+        },
+        {
+          "es": "ya viene",
+          "ru": "уже несут, уже идёт"
+        },
+        {
+          "es": "un momentito",
+          "ru": "секундочку"
+        },
+        {
+          "es": "no se puede",
+          "ru": "нельзя, не получится"
+        },
+        {
+          "es": "claro",
+          "ru": "конечно"
+        },
+        {
+          "es": "por supuesto",
+          "ru": "разумеется"
+        },
+        {
+          "es": "ahorita",
+          "ru": "сейчас, через минутку",
+          "hint": "в Перу значение зависит от ситуации"
+        },
+        {
+          "es": "disculpe la demora",
+          "ru": "извините за задержку"
+        },
+        {
+          "es": "está cerrado",
+          "ru": "закрыто"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "No hay agua por ahora.",
+          "ru": "Воды пока нет."
+        },
+        {
+          "es": "Ya viene su pedido.",
+          "ru": "Ваш заказ уже несут."
+        },
+        {
+          "es": "Un momentito, por favor.",
+          "ru": "Секундочку, пожалуйста."
+        },
+        {
+          "es": "No se puede pagar aquí.",
+          "ru": "Здесь нельзя заплатить."
+        },
+        {
+          "es": "Claro, se lo traigo ahora.",
+          "ru": "Конечно, я принесу это сейчас."
+        },
+        {
+          "es": "Por supuesto, con mucho gusto.",
+          "ru": "Разумеется, с удовольствием."
+        },
+        {
+          "es": "Ahorita le ayudo, joven.",
+          "ru": "Сейчас помогу вам, молодой человек."
+        },
+        {
+          "es": "Disculpe la demora, está cerrado.",
+          "ru": "Извините за задержку, закрыто."
+        }
+      ]
+    }
+  ]
+}

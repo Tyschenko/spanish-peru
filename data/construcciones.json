@@ -1,0 +1,344 @@
+{
+  "id": "construcciones",
+  "title": "Конструкции, из которых строится речь",
+  "subtitle": "Короткие шаблоны для просьб, мнений и связной речи",
+  "lessons": [
+    {
+      "id": "construcciones-1",
+      "title": "Gustar: нравится и хотелось бы",
+      "note": "Me gusta — когда вам это нравится сейчас. Me gustaría — мягкий и вежливый вариант, особенно для заказа.",
+      "vocab": [
+        {
+          "es": "me gusta",
+          "ru": "мне нравится"
+        },
+        {
+          "es": "no me gusta",
+          "ru": "мне не нравится"
+        },
+        {
+          "es": "me gustaría",
+          "ru": "мне хотелось бы"
+        },
+        {
+          "es": "la comida",
+          "ru": "еда"
+        },
+        {
+          "es": "el lugar",
+          "ru": "место"
+        },
+        {
+          "es": "la música",
+          "ru": "музыка"
+        },
+        {
+          "es": "mucho",
+          "ru": "очень; много"
+        },
+        {
+          "es": "más",
+          "ru": "ещё; больше"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Me gusta la comida peruana.",
+          "ru": "Мне нравится перуанская еда."
+        },
+        {
+          "es": "No me gusta esta música.",
+          "ru": "Мне не нравится эта музыка."
+        },
+        {
+          "es": "Me gustaría algo más.",
+          "ru": "Мне хотелось бы ещё что-нибудь."
+        },
+        {
+          "es": "Me gusta mucho este lugar.",
+          "ru": "Мне очень нравится это место."
+        },
+        {
+          "es": "¿Le gusta la música?",
+          "ru": "Вам нравится музыка?"
+        }
+      ]
+    },
+    {
+      "id": "construcciones-2",
+      "title": "Вежливо попросить то, что нужно",
+      "note": "Начинайте с ¿me puede...? — это обычная вежливая просьба. Quisiera особенно удобно использовать в кафе и в отеле.",
+      "vocab": [
+        {
+          "es": "traer",
+          "ru": "принести"
+        },
+        {
+          "es": "dar",
+          "ru": "дать"
+        },
+        {
+          "es": "mostrar",
+          "ru": "показать"
+        },
+        {
+          "es": "quisiera",
+          "ru": "я хотел(а) бы"
+        },
+        {
+          "es": "sería posible",
+          "ru": "было бы возможно"
+        },
+        {
+          "es": "por favor",
+          "ru": "пожалуйста"
+        },
+        {
+          "es": "un momento",
+          "ru": "минуточку"
+        },
+        {
+          "es": "la llave",
+          "ru": "ключ"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Me puede traer agua, por favor?",
+          "ru": "Можете принести воды, пожалуйста?"
+        },
+        {
+          "es": "¿Me puede dar la llave?",
+          "ru": "Можете дать ключ?"
+        },
+        {
+          "es": "¿Me puede mostrar el lugar?",
+          "ru": "Можете показать место?"
+        },
+        {
+          "es": "Quisiera un momento, por favor.",
+          "ru": "Я бы хотел(а) немного времени, пожалуйста."
+        },
+        {
+          "es": "¿Sería posible pagar después?",
+          "ru": "Можно будет заплатить позже?"
+        },
+        {
+          "es": "¿Me puede ayudar un momento?",
+          "ru": "Можете помочь на минутку?"
+        }
+      ]
+    },
+    {
+      "id": "construcciones-3",
+      "title": "Нет, ничего и уже не",
+      "note": "В испанском no ставьте перед действием. Nada, nadie и nunca помогают сказать «ничего», «никого» и «никогда» коротко.",
+      "vocab": [
+        {
+          "es": "nada",
+          "ru": "ничего"
+        },
+        {
+          "es": "nadie",
+          "ru": "никто; никого"
+        },
+        {
+          "es": "nunca",
+          "ru": "никогда"
+        },
+        {
+          "es": "tampoco",
+          "ru": "тоже не"
+        },
+        {
+          "es": "todavía no",
+          "ru": "ещё нет"
+        },
+        {
+          "es": "ya no",
+          "ru": "уже нет; больше не"
+        },
+        {
+          "es": "cerrado",
+          "ru": "закрыт"
+        },
+        {
+          "es": "lejos",
+          "ru": "далеко"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "No quiero nada, gracias.",
+          "ru": "Я ничего не хочу, спасибо."
+        },
+        {
+          "es": "No hay nadie aquí.",
+          "ru": "Здесь никого нет."
+        },
+        {
+          "es": "Nunca tomo alcohol.",
+          "ru": "Я никогда не пью алкоголь."
+        },
+        {
+          "es": "Yo tampoco entiendo.",
+          "ru": "Я тоже не понимаю."
+        },
+        {
+          "es": "Todavía no está abierto.",
+          "ru": "Он ещё не открыт."
+        },
+        {
+          "es": "Ya no está cerrado.",
+          "ru": "Он уже не закрыт."
+        },
+        {
+          "es": "El hotel no está lejos.",
+          "ru": "Отель недалеко."
+        }
+      ]
+    },
+    {
+      "id": "construcciones-4",
+      "title": "Связки для нормальной речи",
+      "note": "Эти короткие слова связывают простые мысли в понятную речь. Ставьте их между двумя короткими фразами.",
+      "vocab": [
+        {
+          "es": "porque",
+          "ru": "потому что"
+        },
+        {
+          "es": "pero",
+          "ru": "но"
+        },
+        {
+          "es": "también",
+          "ru": "тоже; также"
+        },
+        {
+          "es": "entonces",
+          "ru": "тогда; значит"
+        },
+        {
+          "es": "si",
+          "ru": "если; да"
+        },
+        {
+          "es": "cuando",
+          "ru": "когда"
+        },
+        {
+          "es": "aunque",
+          "ru": "хотя"
+        },
+        {
+          "es": "primero",
+          "ru": "сначала"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "No voy porque estoy cansado.",
+          "ru": "Я не иду, потому что устал."
+        },
+        {
+          "es": "Quiero comer, pero después.",
+          "ru": "Я хочу поесть, но позже."
+        },
+        {
+          "es": "Yo también voy al centro.",
+          "ru": "Я тоже еду в центр."
+        },
+        {
+          "es": "Entonces, pago ahora.",
+          "ru": "Тогда я заплачу сейчас."
+        },
+        {
+          "es": "Si puede, ayúdeme por favor.",
+          "ru": "Если можете, помогите мне, пожалуйста."
+        },
+        {
+          "es": "Cuando llegue, le llamo.",
+          "ru": "Когда приеду, позвоню вам."
+        },
+        {
+          "es": "Aunque es tarde, salimos.",
+          "ru": "Хотя поздно, мы выходим."
+        },
+        {
+          "es": "Primero quiero ver el menú.",
+          "ru": "Сначала я хочу посмотреть меню."
+        }
+      ]
+    },
+    {
+      "id": "construcciones-5",
+      "title": "Вчера и завтра: без сложных правил",
+      "note": "Для вчерашнего дня берите готовые короткие формы fui, comí и compré. О будущем проще всего сказать mañana voy a + действие.",
+      "vocab": [
+        {
+          "es": "fui",
+          "ru": "я был; я ходил, ездил"
+        },
+        {
+          "es": "comí",
+          "ru": "я поел"
+        },
+        {
+          "es": "compré",
+          "ru": "я купил"
+        },
+        {
+          "es": "me gustó",
+          "ru": "мне понравилось"
+        },
+        {
+          "es": "ayer",
+          "ru": "вчера"
+        },
+        {
+          "es": "temprano",
+          "ru": "рано"
+        },
+        {
+          "es": "otra vez",
+          "ru": "ещё раз"
+        },
+        {
+          "es": "pronto",
+          "ru": "скоро"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Ayer fui al museo.",
+          "ru": "Вчера я ходил в музей."
+        },
+        {
+          "es": "Comí temprano ayer.",
+          "ru": "Вчера я поел рано."
+        },
+        {
+          "es": "Compré agua y pan.",
+          "ru": "Я купил воды и хлеба."
+        },
+        {
+          "es": "Me gustó mucho el lugar.",
+          "ru": "Мне очень понравилось место."
+        },
+        {
+          "es": "Mañana voy a ir temprano.",
+          "ru": "Завтра я поеду рано."
+        },
+        {
+          "es": "Voy a comprar otra vez.",
+          "ru": "Я куплю ещё раз."
+        },
+        {
+          "es": "El taxi viene pronto.",
+          "ru": "Такси скоро приедет."
+        }
+      ]
+    }
+  ]
+}

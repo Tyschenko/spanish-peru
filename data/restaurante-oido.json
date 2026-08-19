@@ -1,0 +1,332 @@
+{
+  "id": "restaurante-oido",
+  "title": "Что вам скажут в кафе",
+  "subtitle": "Как понимать вопросы персонала и отвечать коротко",
+  "lessons": [
+    {
+      "id": "restaurante-oido-1",
+      "title": "Приветствие и посадка",
+      "note": "Эти фразы вы услышите у входа. После вопроса о количестве людей достаточно назвать число и добавить «por favor». ",
+      "vocab": [
+        {
+          "es": "¿mesa para cuántos?",
+          "ru": "столик на сколько человек?"
+        },
+        {
+          "es": "pase por aquí",
+          "ru": "проходите сюда"
+        },
+        {
+          "es": "¿le traigo la carta?",
+          "ru": "принести вам меню?"
+        },
+        {
+          "es": "por favor, pase",
+          "ru": "пожалуйста, проходите"
+        },
+        {
+          "es": "sígame",
+          "ru": "идите за мной"
+        },
+        {
+          "es": "la terraza",
+          "ru": "терраса"
+        },
+        {
+          "es": "adentro",
+          "ru": "внутри"
+        },
+        {
+          "es": "afuera",
+          "ru": "снаружи"
+        },
+        {
+          "es": "¿prefiere...?",
+          "ru": "вы предпочитаете…?"
+        },
+        {
+          "es": "por este lado",
+          "ru": "с этой стороны"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Mesa para cuántos?",
+          "ru": "Столик на сколько человек?"
+        },
+        {
+          "es": "Para dos, por favor.",
+          "ru": "На двоих, пожалуйста."
+        },
+        {
+          "es": "Pase por aquí, por favor.",
+          "ru": "Проходите сюда, пожалуйста."
+        },
+        {
+          "es": "¿Le traigo la carta?",
+          "ru": "Принести вам меню?"
+        },
+        {
+          "es": "Sí, la carta, gracias.",
+          "ru": "Да, меню, спасибо."
+        },
+        {
+          "es": "¿Prefiere adentro o afuera?",
+          "ru": "Вы предпочитаете внутри или снаружи?"
+        },
+        {
+          "es": "En la terraza, por favor.",
+          "ru": "На террасе, пожалуйста."
+        },
+        {
+          "es": "Por este lado, por favor.",
+          "ru": "С этой стороны, пожалуйста."
+        }
+      ]
+    },
+    {
+      "id": "restaurante-oido-2",
+      "title": "Приём заказа",
+      "note": "Официант обычно сначала спрашивает про напиток, затем про еду. Если ещё не решили, просто ответьте, что хотите ещё немного времени.",
+      "vocab": [
+        {
+          "es": "¿ya sabe qué va a pedir?",
+          "ru": "вы уже знаете, что будете заказывать?"
+        },
+        {
+          "es": "¿algo de tomar?",
+          "ru": "что-нибудь выпить?"
+        },
+        {
+          "es": "¿algo más?",
+          "ru": "что-нибудь ещё?"
+        },
+        {
+          "es": "¿para llevar o para comer aquí?",
+          "ru": "навынос или поесть здесь?"
+        },
+        {
+          "es": "la bebida",
+          "ru": "напиток"
+        },
+        {
+          "es": "la elección",
+          "ru": "выбор"
+        },
+        {
+          "es": "tomar nota",
+          "ru": "записывать заказ"
+        },
+        {
+          "es": "primero",
+          "ru": "сначала"
+        },
+        {
+          "es": "de fondo",
+          "ru": "на основное"
+        },
+        {
+          "es": "todavía",
+          "ru": "ещё, пока"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Ya sabe qué va a pedir?",
+          "ru": "Вы уже знаете, что будете заказывать?"
+        },
+        {
+          "es": "Sí, quisiera pedir ahora.",
+          "ru": "Да, я хотел(а) бы заказать сейчас."
+        },
+        {
+          "es": "¿Algo de tomar?",
+          "ru": "Что-нибудь выпить?"
+        },
+        {
+          "es": "Un café, por favor.",
+          "ru": "Кофе, пожалуйста."
+        },
+        {
+          "es": "¿Algo más para usted?",
+          "ru": "Что-нибудь ещё?"
+        },
+        {
+          "es": "No, nada más, gracias.",
+          "ru": "Нет, больше ничего, спасибо."
+        },
+        {
+          "es": "¿Para llevar o para comer aquí?",
+          "ru": "Навынос или поесть здесь?"
+        },
+        {
+          "es": "Para comer aquí, por favor.",
+          "ru": "Поесть здесь, пожалуйста."
+        }
+      ]
+    },
+    {
+      "id": "restaurante-oido-3",
+      "title": "В процессе",
+      "note": "«Enseguida» и «ya» обычно значат, что просьбу выполнят прямо сейчас. «Se acabó» означает, что блюдо или продукт закончился.",
+      "vocab": [
+        {
+          "es": "¿está todo bien?",
+          "ru": "всё в порядке?"
+        },
+        {
+          "es": "¿le gustó?",
+          "ru": "вам понравилось?"
+        },
+        {
+          "es": "enseguida",
+          "ru": "сейчас, немедленно"
+        },
+        {
+          "es": "ya se lo traigo",
+          "ru": "сейчас вам это принесу"
+        },
+        {
+          "es": "se acabó",
+          "ru": "закончилось, больше нет"
+        },
+        {
+          "es": "ya viene",
+          "ru": "уже несут, сейчас будет"
+        },
+        {
+          "es": "un momentito",
+          "ru": "минутку"
+        },
+        {
+          "es": "no hay",
+          "ru": "нет, не имеется"
+        },
+        {
+          "es": "hacer falta",
+          "ru": "нуждаться, быть нужным"
+        },
+        {
+          "es": "cambiar",
+          "ru": "менять, заменить"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Está todo bien?",
+          "ru": "Всё в порядке?"
+        },
+        {
+          "es": "Sí, está muy bien.",
+          "ru": "Да, всё очень хорошо."
+        },
+        {
+          "es": "¿Le gustó la comida?",
+          "ru": "Вам понравилось?"
+        },
+        {
+          "es": "Sí, me gustó mucho.",
+          "ru": "Да, мне очень понравилось."
+        },
+        {
+          "es": "Enseguida se lo traigo.",
+          "ru": "Сейчас вам это принесу."
+        },
+        {
+          "es": "Ya se lo traigo.",
+          "ru": "Я уже несу это вам."
+        },
+        {
+          "es": "Se acabó el postre.",
+          "ru": "Десерт закончился."
+        },
+        {
+          "es": "Ya viene su pedido.",
+          "ru": "Ваш заказ уже несут."
+        }
+      ]
+    },
+    {
+      "id": "restaurante-oido-4",
+      "title": "Оплата",
+      "note": "Вопрос «junto o separado» — про общий или раздельный счёт. «Vuelto» — сдача; если её нет, лучше оплатить картой или точной суммой.",
+      "vocab": [
+        {
+          "es": "¿junto o separado?",
+          "ru": "вместе или раздельно?"
+        },
+        {
+          "es": "¿con tarjeta o efectivo?",
+          "ru": "картой или наличными?"
+        },
+        {
+          "es": "¿necesita recibo?",
+          "ru": "вам нужен чек?"
+        },
+        {
+          "es": "no tenemos vuelto",
+          "ru": "у нас нет сдачи"
+        },
+        {
+          "es": "el cambio",
+          "ru": "сдача"
+        },
+        {
+          "es": "cobrar",
+          "ru": "взимать плату, рассчитывать"
+        },
+        {
+          "es": "la boleta",
+          "ru": "кассовый чек",
+          "hint": "в Перу так часто называют обычный кассовый чек"
+        },
+        {
+          "es": "el monto",
+          "ru": "сумма"
+        },
+        {
+          "es": "acercar la tarjeta",
+          "ru": "приложить карту"
+        },
+        {
+          "es": "el comprobante",
+          "ru": "платёжная квитанция"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿La cuenta, junto o separado?",
+          "ru": "Счёт вместе или раздельно?"
+        },
+        {
+          "es": "Junto, por favor.",
+          "ru": "Вместе, пожалуйста."
+        },
+        {
+          "es": "¿Con tarjeta o efectivo?",
+          "ru": "Картой или наличными?"
+        },
+        {
+          "es": "Con tarjeta, por favor.",
+          "ru": "Картой, пожалуйста."
+        },
+        {
+          "es": "¿Necesita algún recibo?",
+          "ru": "Вам нужен чек?"
+        },
+        {
+          "es": "Sí, necesito una boleta.",
+          "ru": "Да, мне нужен кассовый чек."
+        },
+        {
+          "es": "No tenemos vuelto ahora.",
+          "ru": "Сейчас у нас нет сдачи."
+        },
+        {
+          "es": "El monto es correcto.",
+          "ru": "Сумма правильная."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "gente",
+  "title": "О себе и small talk",
+  "subtitle": "Представиться, поддержать разговор и вежливо закончить его",
+  "lessons": [
+    {
+      "id": "gente-1",
+      "title": "Коротко рассказать о себе",
+      "note": "Используйте эти готовые фразы при знакомстве, не усложняя рассказ. В Перу нормально отвечать коротко и дружелюбно.",
+      "vocab": [
+        {
+          "es": "me llamo",
+          "ru": "меня зовут"
+        },
+        {
+          "es": "Rusia",
+          "ru": "Россия"
+        },
+        {
+          "es": "Londres",
+          "ru": "Лондон"
+        },
+        {
+          "es": "vivo",
+          "ru": "я живу"
+        },
+        {
+          "es": "trabajo",
+          "ru": "я работаю"
+        },
+        {
+          "es": "años",
+          "ru": "лет, года"
+        },
+        {
+          "es": "vacaciones",
+          "ru": "отпуск"
+        },
+        {
+          "es": "turista",
+          "ru": "турист"
+        },
+        {
+          "es": "mi nombre",
+          "ru": "моё имя"
+        },
+        {
+          "es": "la profesión",
+          "ru": "профессия"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Me llamo Alex.",
+          "ru": "Меня зовут Алекс."
+        },
+        {
+          "es": "Soy de Rusia.",
+          "ru": "Я из России."
+        },
+        {
+          "es": "Vivo en Londres.",
+          "ru": "Я живу в Лондоне."
+        },
+        {
+          "es": "Trabajo en tecnología.",
+          "ru": "Я работаю в технологиях."
+        },
+        {
+          "es": "Tengo veintiséis años.",
+          "ru": "Мне двадцать шесть лет."
+        },
+        {
+          "es": "Estoy de vacaciones.",
+          "ru": "Я в отпуске."
+        },
+        {
+          "es": "Soy turista en Perú.",
+          "ru": "Я турист в Перу."
+        },
+        {
+          "es": "Mi profesión es tecnología.",
+          "ru": "Моя профессия — технологии."
+        }
+      ]
+    },
+    {
+      "id": "gente-2",
+      "title": "Люди и семья вокруг вас",
+      "note": "Эти слова помогают понять, с кем вы говорите или для кого делаете заказ. Solo может означать «один» или «в одиночку».",
+      "vocab": [
+        {
+          "es": "la esposa",
+          "ru": "жена"
+        },
+        {
+          "es": "el esposo",
+          "ru": "муж"
+        },
+        {
+          "es": "el amigo",
+          "ru": "друг"
+        },
+        {
+          "es": "la amiga",
+          "ru": "подруга"
+        },
+        {
+          "es": "la gente",
+          "ru": "люди"
+        },
+        {
+          "es": "el señor",
+          "ru": "господин; мужчина"
+        },
+        {
+          "es": "la chica",
+          "ru": "девушка"
+        },
+        {
+          "es": "juntos",
+          "ru": "вместе"
+        },
+        {
+          "es": "la familia",
+          "ru": "семья"
+        },
+        {
+          "es": "pareja",
+          "ru": "пара; партнёр"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Mi esposa llega mañana.",
+          "ru": "Моя жена приезжает завтра."
+        },
+        {
+          "es": "Mi esposo está aquí.",
+          "ru": "Мой муж здесь."
+        },
+        {
+          "es": "Voy solo, mi amigo viene después.",
+          "ru": "Я еду один, друг придёт позже."
+        },
+        {
+          "es": "La amiga viene después.",
+          "ru": "Подруга придёт позже."
+        },
+        {
+          "es": "Hay mucha gente aquí.",
+          "ru": "Здесь много людей."
+        },
+        {
+          "es": "El señor necesita ayuda.",
+          "ru": "Мужчине нужна помощь."
+        },
+        {
+          "es": "La chica está con familia.",
+          "ru": "Девушка с семьёй."
+        },
+        {
+          "es": "Vamos juntos con mi pareja.",
+          "ru": "Мы идём вместе с моим партнёром."
+        }
+      ]
+    },
+    {
+      "id": "gente-3",
+      "title": "Поддержать короткий разговор",
+      "note": "О стране, еде и первом визите можно поговорить буквально двумя фразами. ¿Me recomienda algo? — хорошая просьба о местном совете.",
+      "vocab": [
+        {
+          "es": "su país",
+          "ru": "ваша страна"
+        },
+        {
+          "es": "primera vez",
+          "ru": "первый раз"
+        },
+        {
+          "es": "recomienda",
+          "ru": "рекомендуете"
+        },
+        {
+          "es": "algo",
+          "ru": "что-нибудь"
+        },
+        {
+          "es": "conocer",
+          "ru": "знакомиться; узнавать"
+        },
+        {
+          "es": "viaje",
+          "ru": "поездка"
+        },
+        {
+          "es": "interesante",
+          "ru": "интересный"
+        },
+        {
+          "es": "costumbre",
+          "ru": "обычай"
+        },
+        {
+          "es": "local",
+          "ru": "местный"
+        },
+        {
+          "es": "favorito",
+          "ru": "любимый"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Le gusta su país?",
+          "ru": "Вам нравится ваша страна?"
+        },
+        {
+          "es": "Es muy bonito su país.",
+          "ru": "Ваша страна очень красивая."
+        },
+        {
+          "es": "Es mi primera vez aquí.",
+          "ru": "Я здесь впервые."
+        },
+        {
+          "es": "¿Me recomienda algo local?",
+          "ru": "Посоветуете что-нибудь местное?"
+        },
+        {
+          "es": "Quiero conocer la ciudad.",
+          "ru": "Я хочу узнать город."
+        },
+        {
+          "es": "Mi viaje es corto.",
+          "ru": "Моя поездка короткая."
+        },
+        {
+          "es": "Es una costumbre interesante.",
+          "ru": "Это интересный обычай."
+        },
+        {
+          "es": "¿Cuál es su lugar favorito?",
+          "ru": "Какое у вас любимое место?"
+        }
+      ]
+    },
+    {
+      "id": "gente-4",
+      "title": "Вежливо закончить разговор",
+      "note": "Эти прощания звучат тепло, но не слишком близко. Que le vaya bien — универсальное пожелание человеку, с которым вы только что поговорили.",
+      "vocab": [
+        {
+          "es": "mucho gusto",
+          "ru": "очень приятно"
+        },
+        {
+          "es": "que le vaya bien",
+          "ru": "всего вам доброго"
+        },
+        {
+          "es": "cuídese",
+          "ru": "берегите себя"
+        },
+        {
+          "es": "nos vemos",
+          "ru": "увидимся"
+        },
+        {
+          "es": "igualmente",
+          "ru": "взаимно"
+        },
+        {
+          "es": "hasta luego",
+          "ru": "до скорого"
+        },
+        {
+          "es": "buen día",
+          "ru": "хорошего дня"
+        },
+        {
+          "es": "gracias por todo",
+          "ru": "спасибо за всё"
+        },
+        {
+          "es": "disculpe",
+          "ru": "извините"
+        },
+        {
+          "es": "permiso",
+          "ru": "разрешите; извините, можно пройти"
+        },
+        {
+          "es": "hasta mañana",
+          "ru": "до завтра"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Mucho gusto, que le vaya bien.",
+          "ru": "Очень приятно, всего вам доброго."
+        },
+        {
+          "es": "Cuídese mucho, hasta luego.",
+          "ru": "Берегите себя, до скорого."
+        },
+        {
+          "es": "Nos vemos mañana entonces.",
+          "ru": "Тогда увидимся завтра."
+        },
+        {
+          "es": "Igualmente, gracias por todo.",
+          "ru": "Взаимно, спасибо за всё."
+        },
+        {
+          "es": "Que tenga buen día.",
+          "ru": "Хорошего вам дня."
+        },
+        {
+          "es": "Disculpe, con permiso.",
+          "ru": "Извините, можно пройти."
+        },
+        {
+          "es": "Hasta mañana, nos vemos pronto.",
+          "ru": "До завтра, скоро увидимся."
+        }
+      ]
+    }
+  ]
+}

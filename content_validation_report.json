@@ -1,0 +1,38 @@
+{
+  "files": {
+    "tienda.json": {
+      "id": "tienda",
+      "lessons": 5,
+      "vocab_entries": 40,
+      "unique_vocab": 40,
+      "phrase_entries": 30,
+      "issues": []
+    },
+    "ciudad.json": {
+      "id": "ciudad",
+      "lessons": 5,
+      "vocab_entries": 42,
+      "unique_vocab": 42,
+      "phrase_entries": 33,
+      "issues": []
+    },
+    "hotel.json": {
+      "id": "hotel",
+      "lessons": 4,
+      "vocab_entries": 41,
+      "unique_vocab": 41,
+      "phrase_entries": 30,
+      "issues": []
+    },
+    "peru.json": {
+      "id": "peru",
+      "lessons": 4,
+      "vocab_entries": 40,
+      "unique_vocab": 40,
+      "phrase_entries": 30,
+      "issues": []
+    }
+  },
+  "cross_file_duplicate_vocab": [],
+  "issues": []
+}
