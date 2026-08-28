@@ -1,121 +1,136 @@
 {
   "id": "tienda",
-  "title": "Магазин и рынок",
+  "title": "Магазин и покупки",
   "subtitle": "Найти нужное, спросить цену и купить без лишнего стресса",
   "lessons": [
     {
       "id": "tienda-1",
-      "title": "Зайти и найти нужное",
-      "note": "В маленьком магазине можно сразу сказать, что вы ищете. Если пока выбираете, solo estoy viendo звучит вежливо и естественно.",
+      "title": "Куда идти за покупками",
+      "note": "В Испании многое покупают в маленьких специализированных магазинах: хлеб в panadería, фрукты во frutería. Estanco — это табачный киоск, но там же продают марки и транспортные карты. На кассе почти всегда спросят ¿quieres bolsa? — пакет платный.",
       "vocab": [
-        {"es": "el local", "ru": "магазин, помещение"},
-        {"es": "el mostrador", "ru": "прилавок"},
-        {"es": "la salida", "ru": "выход"},
-        {"es": "¿dónde está...?", "ru": "где находится...?"},
-        {"es": "buscar", "ru": "искать"},
-        {"es": "solo estoy viendo", "ru": "я просто смотрю", "hint": "вежливо, если пока ничего не покупаете"},
-        {"es": "tener", "ru": "иметь, быть в наличии"},
-        {"es": "abierto", "ru": "открыт"}
+        {"es": "el supermercado", "ru": "супермаркет"},
+        {"es": "la panadería", "ru": "булочная"},
+        {"es": "la frutería", "ru": "магазин фруктов и овощей"},
+        {"es": "la carnicería", "ru": "мясная лавка"},
+        {"es": "el estanco", "ru": "табачный киоск", "hint": "там же марки и транспортные карты"},
+        {"es": "el mercado", "ru": "рынок"},
+        {"es": "la caja", "ru": "касса"},
+        {"es": "la bolsa", "ru": "пакет", "hint": "пакет платный, обычно 5-15 центов"},
+        {"es": "la cesta", "ru": "корзинка"},
+        {"es": "el carrito", "ru": "тележка"}
       ],
       "phrases": [
-        {"es": "¿Dónde está el mostrador?", "ru": "Где прилавок?"},
-        {"es": "Estoy buscando papel higiénico.", "ru": "Я ищу туалетную бумагу."},
-        {"es": "Solo estoy viendo, gracias.", "ru": "Я просто смотрю, спасибо."},
-        {"es": "¿Tiene esto, por favor?", "ru": "У вас это есть, пожалуйста?"},
-        {"es": "¿El local está abierto?", "ru": "Магазин открыт?"},
-        {"es": "¿Dónde está la salida?", "ru": "Где выход?"}
+        {"es": "¿Hay un supermercado por aquí?", "ru": "Тут есть супермаркет?"},
+        {"es": "Voy a la panadería y a la frutería.", "ru": "Я в булочную и за фруктами."},
+        {"es": "Perdona, ¿dónde está la caja?", "ru": "Извини, где касса?"},
+        {"es": "¿Quieres bolsa? Son diez céntimos.", "ru": "Пакет нужен? Он десять центов."},
+        {"es": "Sí, una bolsa grande, por favor.", "ru": "Да, один большой пакет, пожалуйста."},
+        {"es": "Coge una cesta o un carrito.", "ru": "Возьми корзинку или тележку."},
+        {"es": "En el estanco venden tarjetas.", "ru": "В табачном киоске продают карты."}
       ]
     },
     {
       "id": "tienda-2",
-      "title": "Цена и торг на рынке",
-      "note": "На рынке нормально спросить скидку спокойно и доброжелательно. Назовите сумму после ¿me lo deja en...?, если готовы купить сразу.",
+      "title": "Нужные вещи на каждый день",
+      "note": "Это то, что заканчивается в поездке первым. В аптеке дороже, поэтому крем от солнца, гель и щётку проще купить в супермаркете.",
       "vocab": [
-        {"es": "el precio", "ru": "цена"},
-        {"es": "¿cuánto cuesta?", "ru": "сколько стоит?"},
-        {"es": "caro", "ru": "дорогой"},
-        {"es": "barato", "ru": "дешёвый"},
-        {"es": "el descuento", "ru": "скидка"},
-        {"es": "la oferta", "ru": "выгодное предложение"},
-        {"es": "efectivo", "ru": "наличные"},
-        {"es": "la tarjeta", "ru": "карта для оплаты"}
+        {"es": "el agua", "ru": "вода", "hint": "слово женского рода, но с артиклем el"},
+        {"es": "el papel higiénico", "ru": "туалетная бумага"},
+        {"es": "el gel de ducha", "ru": "гель для душа"},
+        {"es": "el champú", "ru": "шампунь"},
+        {"es": "la pasta de dientes", "ru": "зубная паста"},
+        {"es": "el cepillo de dientes", "ru": "зубная щётка"},
+        {"es": "las pilas", "ru": "батарейки"},
+        {"es": "el cargador", "ru": "зарядка"},
+        {"es": "la crema solar", "ru": "крем от солнца"},
+        {"es": "los pañuelos", "ru": "бумажные платки"}
       ],
       "phrases": [
-        {"es": "¿Cuánto cuesta este cargador?", "ru": "Сколько стоит это зарядное устройство?"},
-        {"es": "¿Cuánto vale este jabón?", "ru": "Сколько стоит это мыло?"},
-        {"es": "Es muy caro para mí.", "ru": "Для меня это слишком дорого."},
-        {"es": "¿Me da un descuento?", "ru": "Сделаете скидку?"},
-        {"es": "¿Me lo deja en veinte soles?", "ru": "Отдадите за двадцать солей?"},
-        {"es": "¿Acepta tarjeta o efectivo?", "ru": "Принимаете карту или наличные?"}
+        {"es": "¿Tienes crema solar y champú?", "ru": "У тебя есть крем от солнца и шампунь?"},
+        {"es": "Necesito pasta de dientes y un cepillo de dientes.", "ru": "Мне нужна зубная паста и щётка."},
+        {"es": "¿Dónde está el papel higiénico?", "ru": "Где туалетная бумага?"},
+        {"es": "Dos botellas de agua, por favor.", "ru": "Две бутылки воды, пожалуйста."},
+        {"es": "¿Vendéis pilas y cargadores?", "ru": "Вы продаёте батарейки и зарядки?"},
+        {"es": "También quiero gel de ducha y pañuelos.", "ru": "Ещё хочу гель для душа и платки."}
       ]
     },
     {
       "id": "tienda-3",
-      "title": "Купить или отказаться",
-      "note": "Me lo llevo — короткий и естественный способ сказать «беру». Для отказа достаточно улыбнуться и сказать no gracias.",
+      "title": "Цена и оплата",
+      "note": "В магазинах в Испании не торгуются: цена на этикетке окончательная. Просьба ¿me haces precio? уместна только на рынке или у уличного продавца. Чтобы заплатить, достаточно сказать ¿me cobras? — «посчитай меня».",
       "vocab": [
-        {"es": "llevar", "ru": "брать, покупать"},
-        {"es": "envolver", "ru": "заворачивать, упаковывать"},
-        {"es": "la bolsa", "ru": "пакет"},
-        {"es": "no gracias", "ru": "нет, спасибо"},
-        {"es": "pagar", "ru": "платить"},
-        {"es": "algo más", "ru": "что-нибудь ещё"},
-        {"es": "el recibo", "ru": "чек"},
-        {"es": "listo", "ru": "готово, всё"}
+        {"es": "¿cuánto vale?", "ru": "сколько стоит?"},
+        {"es": "¿cuánto es?", "ru": "сколько с меня?"},
+        {"es": "la etiqueta", "ru": "ценник, этикетка"},
+        {"es": "la oferta", "ru": "акция, скидочное предложение"},
+        {"es": "el descuento", "ru": "скидка"},
+        {"es": "el ticket", "ru": "чек"},
+        {"es": "la vuelta", "ru": "сдача"},
+        {"es": "suelto", "ru": "мелочь, мелкие деньги"},
+        {"es": "¿me cobras?", "ru": "посчитаешь меня?", "hint": "так просят чек и оплату"},
+        {"es": "¿me haces precio?", "ru": "сделаешь скидку?", "hint": "только на рынке, не в магазине"}
       ],
       "phrases": [
-        {"es": "Me lo llevo, por favor.", "ru": "Я это беру, пожалуйста."},
-        {"es": "No gracias, no necesito más.", "ru": "Нет, спасибо, больше не нужно."},
-        {"es": "¿Me lo puede envolver?", "ru": "Можете это упаковать?"},
-        {"es": "Una bolsa, por favor.", "ru": "Пакет, пожалуйста."},
-        {"es": "¿Algo más para pagar?", "ru": "Ещё что-нибудь оплатить?"},
-        {"es": "Quiero el recibo, por favor.", "ru": "Мне нужен чек, пожалуйста."},
-        {"es": "Listo, pago con tarjeta.", "ru": "Готово, плачу картой."}
+        {"es": "¿Cuánto vale esta camiseta?", "ru": "Сколько стоит эта футболка?"},
+        {"es": "Perdona, ¿cuánto es todo?", "ru": "Извини, сколько всего?"},
+        {"es": "¿Me cobras, por favor?", "ru": "Посчитай меня, пожалуйста."},
+        {"es": "En la etiqueta pone dos euros treinta.", "ru": "На ценнике написано два евро тридцать."},
+        {"es": "Está de oferta, hay descuento.", "ru": "Это по акции, есть скидка."},
+        {"es": "No tengo suelto, ¿tienes vuelta?", "ru": "У меня нет мелочи, сдача есть?"},
+        {"es": "¿Me haces precio si llevo dos?", "ru": "Сделаешь скидку, если возьму две?"},
+        {"es": "¿Me das el ticket, por favor?", "ru": "Дашь чек, пожалуйста?"}
       ]
     },
     {
       "id": "tienda-4",
-      "title": "Нужные вещи на каждый день",
-      "note": "Эти вещи удобно перечислять после necesito или busco. Protector solar и repelente особенно полезны в поездке.",
+      "title": "Купить или отказаться",
+      "note": "Me lo llevo — это «беру». Solo estoy mirando вежливо закрывает разговор, если вы просто зашли посмотреть. Продавец часто спрашивает ¿te pongo algo más?",
       "vocab": [
-        {"es": "el agua", "ru": "вода"},
-        {"es": "el papel higiénico", "ru": "туалетная бумага"},
-        {"es": "el jabón", "ru": "мыло"},
-        {"es": "la pasta de dientes", "ru": "зубная паста"},
-        {"es": "las pilas", "ru": "батарейки"},
-        {"es": "el cargador", "ru": "зарядное устройство"},
-        {"es": "el protector solar", "ru": "солнцезащитный крем"},
-        {"es": "el repelente", "ru": "репеллент от насекомых"}
+        {"es": "me lo llevo", "ru": "беру это"},
+        {"es": "solo estoy mirando", "ru": "я просто смотрю"},
+        {"es": "lo voy a pensar", "ru": "я подумаю"},
+        {"es": "luego vuelvo", "ru": "я потом вернусь"},
+        {"es": "¿me lo envuelves?", "ru": "завернёшь это?"},
+        {"es": "el regalo", "ru": "подарок"},
+        {"es": "devolver", "ru": "вернуть, сдать обратно"},
+        {"es": "cambiarlo", "ru": "поменять это"},
+        {"es": "¿te pongo algo más?", "ru": "тебе что-нибудь ещё?", "hint": "так спрашивает продавец"},
+        {"es": "ya está", "ru": "всё, достаточно"}
       ],
       "phrases": [
-        {"es": "Busco agua y papel higiénico.", "ru": "Ищу воду и туалетную бумагу."},
-        {"es": "Necesito jabón y pasta de dientes.", "ru": "Мне нужны мыло и зубная паста."},
-        {"es": "¿Tiene pilas para el cargador?", "ru": "У вас есть батарейки для зарядного устройства?"},
-        {"es": "Quiero protector solar, por favor.", "ru": "Мне нужен солнцезащитный крем, пожалуйста."},
-        {"es": "También necesito repelente para mosquitos.", "ru": "Мне ещё нужен репеллент от комаров."}
+        {"es": "Vale, me lo llevo.", "ru": "Хорошо, беру."},
+        {"es": "Solo estoy mirando, gracias.", "ru": "Я просто смотрю, спасибо."},
+        {"es": "Lo voy a pensar y luego vuelvo.", "ru": "Я подумаю и потом вернусь."},
+        {"es": "¿Me lo envuelves? Es un regalo.", "ru": "Завернёшь? Это подарок."},
+        {"es": "¿Puedo devolverlo o cambiarlo?", "ru": "Могу это вернуть или поменять?"},
+        {"es": "¿Te pongo algo más? No, ya está.", "ru": "Что-нибудь ещё? Нет, всё."},
+        {"es": "Con el ticket puedes devolverlo.", "ru": "С чеком можешь это вернуть."}
       ]
     },
     {
       "id": "tienda-5",
       "title": "Примерить и подобрать",
-      "note": "В обычном магазине спросите про probador, а затем назовите размер или цвет. Me queda grande говорят о вещи, которая вам велика.",
+      "note": "Одежда — la talla, обувь — el número. Me queda grande значит «велико мне», а не «большое вообще». В маленьких магазинах продавец обращается на tú почти всегда.",
       "vocab": [
-        {"es": "probarse", "ru": "примерять"},
-        {"es": "grande", "ru": "большой, великоват"},
-        {"es": "pequeño", "ru": "маленький, маловат"},
-        {"es": "otro color", "ru": "другой цвет"},
+        {"es": "¿me lo puedo probar?", "ru": "можно это примерить?"},
         {"es": "el probador", "ru": "примерочная"},
         {"es": "la talla", "ru": "размер одежды"},
-        {"es": "quedar", "ru": "сидеть по размеру"},
-        {"es": "la ropa", "ru": "одежда"}
+        {"es": "el número", "ru": "размер обуви"},
+        {"es": "me queda grande", "ru": "мне велико"},
+        {"es": "me queda pequeño", "ru": "мне мало"},
+        {"es": "me queda bien", "ru": "мне подходит"},
+        {"es": "¿tienes otro color?", "ru": "другой цвет есть?"},
+        {"es": "la camiseta", "ru": "футболка"},
+        {"es": "los zapatos", "ru": "туфли, обувь"}
       ],
       "phrases": [
-        {"es": "¿Me lo puedo probar?", "ru": "Можно это примерить?"},
-        {"es": "Me queda grande esta talla.", "ru": "Этот размер мне велик."},
-        {"es": "¿Tiene otro color?", "ru": "Есть другой цвет?"},
+        {"es": "¿Me lo puedo probar?", "ru": "Можно примерить?"},
         {"es": "¿Dónde está el probador?", "ru": "Где примерочная?"},
-        {"es": "Esta ropa me queda pequeña.", "ru": "Эта одежда мне мала."},
-        {"es": "Quiero una talla más grande.", "ru": "Мне нужен размер побольше."}
+        {"es": "Esta camiseta me queda grande.", "ru": "Эта футболка мне велика."},
+        {"es": "¿Tienes otro color o otra talla?", "ru": "Есть другой цвет или размер?"},
+        {"es": "¿Qué número usas?", "ru": "Какой у тебя размер обуви?"},
+        {"es": "Estos zapatos me quedan pequeños.", "ru": "Эти туфли мне малы."},
+        {"es": "Me queda bien, me lo llevo.", "ru": "Мне подходит, беру."}
       ]
     }
   ]

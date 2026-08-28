@@ -16,35 +16,49 @@ ORDER = [
 SUBTITLES = {
     "saludos": "Первый час в стране: как поздороваться и не обидеть",
     "supervivencia": "Десяток фраз, которые вытащат из любой ситуации",
-    "numeros": "Считать, слышать цены и не переплачивать",
+    "numeros": "Считать, слышать цены в евро и не переплачивать",
     "preguntas": "Спрашивать самому и понимать, о чём спросили вас",
-    "restaurante": "Сесть, заказать, уточнить, попросить счёт",
-    "comida": "Что написано в меню и что вы хотите съесть",
-    "restaurante-oido": "Только на понимание: реплики официанта и кассира",
-    "tienda": "Магазин, рынок, цена, размер, торг",
-    "cantidades": "Много, мало, ещё, половина, порция",
-    "ciudad": "Дорога, такси, автобус, где здесь туалет",
-    "tiempo": "Часы, дни, даты, «во сколько открывается»",
-    "hotel": "Заселение, номер, горячая вода, вайфай",
-    "verbos": "Ser, estar, tener, ir, querer, poder — в готовых формах",
-    "construcciones": "Каркас речи: me gusta, ¿me puede…?, voy a…",
+    "restaurante": "Бар и ресторан: заказать, уточнить, расплатиться",
+    "comida": "Что написано в меню: тапас, menu del día, напитки",
+    "restaurante-oido": "Только на понимание: реплики официанта и бармена",
+    "tienda": "Магазин, касса, размер, примерочная",
+    "cantidades": "Много, мало, ещё, порция, caña",
+    "ciudad": "Дорога, метро, такси, где здесь туалет",
+    "tiempo": "Часы, дни, даты и испанский распорядок дня",
+    "hotel": "Заселение, номер, вайфай, просьбы",
+    "verbos": "Ser, estar, tener, ir, querer — и формы vosotros на понимание",
+    "construcciones": "Каркас речи: me gusta, ¿me pones…?, voy a…",
     "adjetivos": "Описать вещь, место и своё состояние",
     "gente": "Рассказать о себе и поддержать короткий разговор",
     "problemas": "Аптека, врач, кража, «не работает»",
-    "peru": "Местные слова, высота, билеты, деньги",
+    "peru": "Только отличия от испанского Испании",
 }
 
-# Слова и формы, которых в перуанском курсе быть не должно
+BONUS_UNITS = {"peru"}
+
+# Основной курс — кастильский. Латиноамериканские варианты допустимы только в блоке про Перу.
 BANNED = {
-    r"\bvale\b": "испанское vale → bueno / está bien",
-    r"\bzumo\b": "zumo → jugo",
-    r"\bmóvil\b": "móvil → celular",
-    r"\bpatata": "patata → papa",
-    r"\baguacate\b": "aguacate → palta",
-    r"\bcoger\b": "coger → tomar",
-    r"\bordenador\b": "ordenador → computadora",
-    r"\bvosotros\b": "форма vosotros",
-    r"\b(tenéis|sois|estáis|queréis|podéis|habláis|vais|hacéis)\b": "форма vosotros",
+    r"\bpapas?\b": "papa → patata (ЛА)",
+    r"\bpaltas?\b": "palta → aguacate (ЛА)",
+    r"\bjugos?\b": "jugo → zumo (ЛА)",
+    r"\bcelulares?\b": "celular → móvil (ЛА)",
+    r"\bpasajes?\b": "pasaje → billete (ЛА)",
+    r"\bdepartamentos?\b": "departamento → piso (ЛА)",
+    r"\bcomputadoras?\b": "computadora → ordenador (ЛА)",
+    r"\bcarros?\b": "carro → coche (ЛА)",
+    r"\bsoles?\b": "sol/soles → euro (ЛА)",
+    r"(?<!billete )\bsencillo\b": "sencillo → suelto / cambio (ЛА)",
+    r"\bvuelto\b": "vuelto → la vuelta / el cambio (ЛА)",
+    r"\bahorita\b": "ahorita → ahora mismo (ЛА)",
+    r"\b(chévere|bacán|chibolo)\b": "перуанский сленг",
+    r"\b(ceviche|lomo saltado|ají de gallina|chicha morada|soroche)\b": "перуанская реалия",
+    r"\bvos\b": "аргентинское vos",
+}
+
+# В блоке про Перу не должно быть форм и слов, которые там не говорят
+BANNED_IN_BONUS = {
+    r"\bvosotros\b": "vosotros в Перу не используют",
+    r"\b(tenéis|sois|estáis|queréis|podéis|habláis|habéis|hacéis)\b": "форма vosotros в Перу",
 }
 
 MIN_VOCAB = 5
@@ -81,8 +95,10 @@ def main() -> int:
                     if k in store:
                         continue
                     store[k] = f"{uid}/{l['id']}"
-                    for pat, msg in BANNED.items():
-                        if re.search(pat, " " + es.lower() + " "):
+                    checks = BANNED_IN_BONUS if uid in BONUS_UNITS else BANNED
+                    hay = " " + re.sub(r"[^\w\sáéíóúñü]", " ", es.lower()) + " "
+                    for pat, msg in checks.items():
+                        if re.search(pat, hay):
                             problems.append(f"{uid}/{l['id']}: «{es}» — {msg}")
                     kept.append(it)
                 l[field] = kept
@@ -93,7 +109,9 @@ def main() -> int:
                 problems.append(f"{uid}/{l['id']}: мало фраз ({np_})")
         units.append(u)
 
-    course = {"version": 1, "language": "es-ES", "units": units}
+    for u in units:
+        u["bonus"] = u["id"] in BONUS_UNITS
+    course = {"version": 2, "language": "es-ES", "units": units}
     (DATA / "course.json").write_text(
         json.dumps(course, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
     )

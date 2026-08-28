@@ -1,12 +1,12 @@
 {
   "id": "adjetivos",
   "title": "Прилагательные и описания",
-  "subtitle": "Как быстро описать цену, размер, состояние и впечатление",
+  "subtitle": "Как оценить еду, цену, место и своё состояние по-испански",
   "lessons": [
     {
       "id": "adjetivos-1",
-      "title": "Базовые противоположности",
-      "note": "Сравнивайте два варианта простыми словами: caro или barato, grande или pequeño. Cerca и lejos особенно полезны для дороги.",
+      "title": "Оценка: genial, buenísimo, fatal",
+      "note": "О еде в Испании говорят bueno или buenísimo, а не rico. Genial — «отлично, класс», fatal — «отвратительно, ужасно»; оба слова слышны каждый день.",
       "vocab": [
         {
           "es": "bueno",
@@ -17,13 +17,70 @@
           "ru": "плохой"
         },
         {
-          "es": "grande",
-          "ru": "большой"
+          "es": "genial",
+          "ru": "отличный, классный"
         },
         {
-          "es": "pequeño",
-          "ru": "маленький"
+          "es": "buenísimo",
+          "ru": "очень вкусный, отличный"
         },
+        {
+          "es": "fatal",
+          "ru": "ужасный, отвратительный"
+        },
+        {
+          "es": "regular",
+          "ru": "так себе, средне"
+        },
+        {
+          "es": "bonito",
+          "ru": "красивый"
+        },
+        {
+          "es": "feo",
+          "ru": "некрасивый"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "El menú del día está buenísimo.",
+          "ru": "Обед по меню очень вкусный."
+        },
+        {
+          "es": "Este sitio es genial.",
+          "ru": "Это место классное."
+        },
+        {
+          "es": "¿Es bueno o malo?",
+          "ru": "Это хорошее или плохое?"
+        },
+        {
+          "es": "El café de aquí es muy bueno.",
+          "ru": "Кофе здесь очень хороший."
+        },
+        {
+          "es": "La cena estaba fatal.",
+          "ru": "Ужин был ужасный."
+        },
+        {
+          "es": "Está regular, ni bien ni mal.",
+          "ru": "Так себе, ни хорошо ни плохо."
+        },
+        {
+          "es": "El hotel es bonito y no es caro.",
+          "ru": "Отель красивый и недорогой."
+        },
+        {
+          "es": "El barrio es feo pero tranquilo.",
+          "ru": "Район некрасивый, зато спокойный."
+        }
+      ]
+    },
+    {
+      "id": "adjetivos-2",
+      "title": "Цена, шум и чистота",
+      "note": "Этими словами описывают бар, район и жильё. Caro и barato ставят после существительного: un bar caro, un hotel barato.",
+      "vocab": [
         {
           "es": "caro",
           "ru": "дорогой"
@@ -33,150 +90,12 @@
           "ru": "дешёвый"
         },
         {
-          "es": "nuevo",
-          "ru": "новый"
+          "es": "tranquilo",
+          "ru": "спокойный, тихий"
         },
         {
-          "es": "viejo",
-          "ru": "старый"
-        },
-        {
-          "es": "cerca",
-          "ru": "близко"
-        },
-        {
-          "es": "difícil",
-          "ru": "сложный"
-        }
-      ],
-      "phrases": [
-        {
-          "es": "¿Es bueno o malo?",
-          "ru": "Это хорошее или плохое?"
-        },
-        {
-          "es": "Quiero un cuarto grande.",
-          "ru": "Я хочу большой номер."
-        },
-        {
-          "es": "Busco un cuarto pequeño y barato.",
-          "ru": "Я ищу маленький и недорогой номер."
-        },
-        {
-          "es": "Este tour es caro.",
-          "ru": "Этот тур дорогой."
-        },
-        {
-          "es": "Mi celular es nuevo.",
-          "ru": "Мой телефон новый."
-        },
-        {
-          "es": "El edificio viejo está cerca.",
-          "ru": "Старое здание близко."
-        },
-        {
-          "es": "¿Es difícil llegar?",
-          "ru": "Туда сложно добраться?"
-        },
-        {
-          "es": "Este lugar es muy grande.",
-          "ru": "Это место очень большое."
-        }
-      ]
-    },
-    {
-      "id": "adjetivos-2",
-      "title": "Как вы себя чувствуете",
-      "note": "После estoy сразу называйте своё состояние. Эти слова пригодятся и в отеле, и в аптеке.",
-      "vocab": [
-        {
-          "es": "cansado",
-          "ru": "уставший"
-        },
-        {
-          "es": "enfermo",
-          "ru": "больной"
-        },
-        {
-          "es": "contento",
-          "ru": "довольный"
-        },
-        {
-          "es": "ocupado",
-          "ru": "занятый"
-        },
-        {
-          "es": "listo",
-          "ru": "готовый"
-        },
-        {
-          "es": "perdido",
-          "ru": "потерявшийся; заблудившийся"
-        },
-        {
-          "es": "seguro",
-          "ru": "безопасный; уверенный"
-        },
-        {
-          "es": "lleno",
-          "ru": "полный; заполненный"
-        },
-        {
-          "es": "nervioso",
-          "ru": "нервный"
-        },
-        {
-          "es": "mareado",
-          "ru": "испытывающий головокружение"
-        }
-      ],
-      "phrases": [
-        {
-          "es": "Estoy cansado, nervioso y mareado.",
-          "ru": "Я устал, нервничаю и чувствую головокружение."
-        },
-        {
-          "es": "Estoy enfermo desde ayer.",
-          "ru": "Я болею со вчерашнего дня."
-        },
-        {
-          "es": "Estoy contento aquí, pero solo.",
-          "ru": "Мне здесь приятно, но я один."
-        },
-        {
-          "es": "Ahora estoy ocupado.",
-          "ru": "Сейчас я занят."
-        },
-        {
-          "es": "Estoy listo para salir.",
-          "ru": "Я готов выходить."
-        },
-        {
-          "es": "Estoy perdido, ¿dónde estoy?",
-          "ru": "Я заблудился, где я?"
-        },
-        {
-          "es": "¿Este barrio es seguro?",
-          "ru": "Этот район безопасный?"
-        },
-        {
-          "es": "El bus está lleno.",
-          "ru": "Автобус полный."
-        }
-      ]
-    },
-    {
-      "id": "adjetivos-3",
-      "title": "Качество и впечатление",
-      "note": "Этими словами удобно оценить еду, жильё и район. Rico в Перу чаще всего говорят о вкусной еде.",
-      "vocab": [
-        {
-          "es": "bonito",
-          "ru": "красивый"
-        },
-        {
-          "es": "feo",
-          "ru": "некрасивый"
+          "es": "ruidoso",
+          "ru": "шумный"
         },
         {
           "es": "limpio",
@@ -187,109 +106,171 @@
           "ru": "грязный"
         },
         {
-          "es": "rico",
-          "ru": "вкусный"
+          "es": "cerrado",
+          "ru": "закрытый"
         },
         {
-          "es": "tranquilo",
-          "ru": "спокойный"
+          "es": "lleno",
+          "ru": "полный, битком"
         },
         {
-          "es": "ruidoso",
-          "ru": "шумный"
-        },
-        {
-          "es": "peligroso",
-          "ru": "опасный"
-        },
-        {
-          "es": "rápido",
-          "ru": "быстрый"
-        },
-        {
-          "es": "lento",
-          "ru": "медленный"
+          "es": "vacío",
+          "ru": "пустой"
         }
       ],
       "phrases": [
         {
-          "es": "El parque es bonito.",
-          "ru": "Парк красивый."
+          "es": "Este bar es muy caro.",
+          "ru": "Этот бар очень дорогой."
         },
         {
-          "es": "El cuarto feo está sucio.",
-          "ru": "Некрасивый номер грязный."
+          "es": "Busco algo más barato.",
+          "ru": "Я ищу что-то подешевле."
+        },
+        {
+          "es": "El barrio es tranquilo por la noche.",
+          "ru": "Район ночью тихий."
+        },
+        {
+          "es": "La calle es ruidosa.",
+          "ru": "Улица шумная."
         },
         {
           "es": "El baño está limpio.",
           "ru": "Туалет чистый."
         },
         {
-          "es": "Este plato está rico.",
-          "ru": "Это блюдо вкусное."
+          "es": "Los vasos están sucios.",
+          "ru": "Стаканы грязные."
         },
         {
-          "es": "El barrio es tranquilo.",
-          "ru": "Район спокойный."
+          "es": "Está cerrado hasta las cinco.",
+          "ru": "Закрыто до пяти."
         },
         {
-          "es": "El bar es ruidoso.",
-          "ru": "Бар шумный."
+          "es": "El bar está lleno, este está vacío.",
+          "ru": "Тот бар полный, этот пустой."
+        }
+      ]
+    },
+    {
+      "id": "adjetivos-3",
+      "title": "Как ты себя чувствуешь",
+      "note": "После estoy сразу называешь состояние. С женским родом форма меняется: estoy cansada, estoy ocupada.",
+      "vocab": [
+        {
+          "es": "cansado",
+          "ru": "уставший"
         },
         {
-          "es": "Este camino es peligroso.",
-          "ru": "Эта дорога опасная."
+          "es": "ocupado",
+          "ru": "занятый"
         },
         {
-          "es": "El taxi es rápido, no lento.",
-          "ru": "Такси быстрое, не медленное."
+          "es": "enfermo",
+          "ru": "больной"
+        },
+        {
+          "es": "contento",
+          "ru": "довольный"
+        },
+        {
+          "es": "listo",
+          "ru": "готовый"
+        },
+        {
+          "es": "perdido",
+          "ru": "заблудившийся"
+        },
+        {
+          "es": "solo",
+          "ru": "один, без компании"
+        },
+        {
+          "es": "encantado",
+          "ru": "в восторге, очень довольный"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "Estoy muy cansado hoy.",
+          "ru": "Я сегодня очень устал."
+        },
+        {
+          "es": "Ahora estoy ocupado.",
+          "ru": "Сейчас я занят."
+        },
+        {
+          "es": "Estoy enfermo desde ayer.",
+          "ru": "Я болею со вчерашнего дня."
+        },
+        {
+          "es": "Estoy contento con el hotel.",
+          "ru": "Я доволен отелем."
+        },
+        {
+          "es": "Ya estoy listo, vamos.",
+          "ru": "Я готов, идём."
+        },
+        {
+          "es": "Estoy perdido, ¿me ayudas?",
+          "ru": "Я заблудился, поможешь?"
+        },
+        {
+          "es": "Viajo solo.",
+          "ru": "Я путешествую один."
+        },
+        {
+          "es": "Estamos encantados con la ciudad.",
+          "ru": "Мы в восторге от города."
         }
       ]
     },
     {
       "id": "adjetivos-4",
-      "title": "Один или несколько: говорите как в жизни",
-      "note": "С предметом женского рода выбирайте форму на -a: limpia. Если предметов несколько, во фразе часто будет -s: sucios, limpios.",
+      "title": "Согласование: род и число",
+      "note": "Прилагательное подстраивается под слово: la calle ruidosa, los servicios limpios, las mesas ocupadas. Если слово женского рода — форма на -a, если их несколько — плюс -s.",
       "vocab": [
         {
           "es": "la habitación",
-          "ru": "комната, номер"
+          "ru": "номер, комната"
         },
         {
-          "es": "los baños",
-          "ru": "туалеты"
+          "es": "las habitaciones",
+          "ru": "номера, комнаты"
         },
         {
-          "es": "la calle",
-          "ru": "улица"
+          "es": "los servicios",
+          "ru": "туалет в заведении",
+          "hint": "в Испании так и спрашивают: ¿los servicios?"
         },
         {
-          "es": "las calles",
-          "ru": "улицы"
+          "es": "las mesas",
+          "ru": "столики"
         },
         {
-          "es": "la puerta",
-          "ru": "дверь"
+          "es": "los precios",
+          "ru": "цены"
         },
         {
-          "es": "las ventanas",
-          "ru": "окна"
+          "es": "la ciudad",
+          "ru": "город"
         },
         {
-          "es": "fácil",
-          "ru": "лёгкий; простой"
+          "es": "ruidosas",
+          "ru": "шумные"
         },
         {
-          "es": "lejana",
-          "ru": "далёкая"
-        },
-        {
-          "es": "vacías",
-          "ru": "пустые"
+          "es": "limpios",
+          "ru": "чистые"
         },
         {
           "es": "ocupadas",
           "ru": "занятые"
+        },
+        {
+          "es": "buenas",
+          "ru": "хорошие"
         }
       ],
       "phrases": [
@@ -298,32 +279,109 @@
           "ru": "Номер чистый."
         },
         {
-          "es": "Los baños están sucios.",
-          "ru": "Туалеты грязные."
-        },
-        {
-          "es": "La calle lejana es tranquila.",
-          "ru": "Дальняя улица спокойная."
-        },
-        {
-          "es": "Las calles son peligrosas.",
-          "ru": "Улицы опасные."
-        },
-        {
-          "es": "La puerta y ventanas están cerradas.",
-          "ru": "Дверь и окна закрыты."
-        },
-        {
-          "es": "La dirección es fácil.",
-          "ru": "Адрес простой."
-        },
-        {
-          "es": "Las mesas están vacías.",
-          "ru": "Столики свободны."
-        },
-        {
           "es": "Las habitaciones están ocupadas.",
           "ru": "Номера заняты."
+        },
+        {
+          "es": "Los servicios están limpios.",
+          "ru": "Туалеты чистые."
+        },
+        {
+          "es": "Las mesas de dentro están libres.",
+          "ru": "Столики внутри свободны."
+        },
+        {
+          "es": "Los precios aquí son buenos.",
+          "ru": "Цены здесь хорошие."
+        },
+        {
+          "es": "La ciudad es tranquila en agosto.",
+          "ru": "В августе город тихий."
+        },
+        {
+          "es": "Las calles son ruidosas por la noche.",
+          "ru": "Улицы ночью шумные."
+        },
+        {
+          "es": "Mi habitación es pequeña pero buena.",
+          "ru": "Мой номер маленький, но хороший."
+        }
+      ]
+    },
+    {
+      "id": "adjetivos-5",
+      "title": "Быстро, удобно, обычно",
+      "note": "Такими словами описывают дорогу, жильё и местные привычки. Típico часто слышно в баре: es muy típico de aquí — «это здесь обычное дело».",
+      "vocab": [
+        {
+          "es": "rápido",
+          "ru": "быстрый"
+        },
+        {
+          "es": "lento",
+          "ru": "медленный"
+        },
+        {
+          "es": "fácil",
+          "ru": "лёгкий, простой"
+        },
+        {
+          "es": "difícil",
+          "ru": "сложный"
+        },
+        {
+          "es": "peligroso",
+          "ru": "опасный"
+        },
+        {
+          "es": "cómodo",
+          "ru": "удобный"
+        },
+        {
+          "es": "incómodo",
+          "ru": "неудобный"
+        },
+        {
+          "es": "típico",
+          "ru": "типичный, местный"
+        },
+        {
+          "es": "raro",
+          "ru": "странный"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "El metro es rápido, el bus es lento.",
+          "ru": "Метро быстрое, автобус медленный."
+        },
+        {
+          "es": "¿Es fácil llegar andando?",
+          "ru": "Пешком дойти легко?"
+        },
+        {
+          "es": "Es difícil aparcar aquí.",
+          "ru": "Здесь сложно припарковаться."
+        },
+        {
+          "es": "Por la noche es peligroso.",
+          "ru": "Ночью здесь опасно."
+        },
+        {
+          "es": "La cama es muy cómoda.",
+          "ru": "Кровать очень удобная."
+        },
+        {
+          "es": "El asiento es incómodo.",
+          "ru": "Место неудобное."
+        },
+        {
+          "es": "Este plato es muy típico de aquí.",
+          "ru": "Это очень местное блюдо."
+        },
+        {
+          "es": "Es raro, pero está bueno.",
+          "ru": "Странно, но вкусно."
         }
       ]
     }

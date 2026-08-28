@@ -1,130 +1,384 @@
 {
   "id": "numeros",
   "title": "Числа и цены",
-  "subtitle": "Как понимать цены в солях, платить и получать сдачу",
+  "subtitle": "Как понимать цены в евро, платить картой или наличными и получать сдачу",
   "lessons": [
     {
       "id": "numeros-1",
       "title": "От нуля до десяти",
-      "note": "Цены в маленьких магазинах часто называют быстро. Сначала полезно уверенно узнать короткие числа и сумму в солях.",
+      "note": "Цены в Испании называют в евро и céntimos, часто очень быстро. Сразу привыкайте: c перед e/i и z в Испании звучат как английское «th», поэтому cinco — «синко» с межзубным с, а gracias — «грасиас».",
       "vocab": [
-        {"es": "cero", "ru": "ноль"},
-        {"es": "uno", "ru": "один"},
-        {"es": "dos", "ru": "два"},
-        {"es": "tres", "ru": "три"},
-        {"es": "cuatro", "ru": "четыре"},
-        {"es": "cinco", "ru": "пять"},
-        {"es": "seis", "ru": "шесть"},
-        {"es": "siete", "ru": "семь"},
-        {"es": "ocho", "ru": "восемь"},
-        {"es": "nueve", "ru": "девять"},
-        {"es": "diez", "ru": "десять"}
+        {
+          "es": "cero",
+          "ru": "ноль"
+        },
+        {
+          "es": "uno",
+          "ru": "один"
+        },
+        {
+          "es": "dos",
+          "ru": "два"
+        },
+        {
+          "es": "tres",
+          "ru": "три"
+        },
+        {
+          "es": "cuatro",
+          "ru": "четыре"
+        },
+        {
+          "es": "cinco",
+          "ru": "пять"
+        },
+        {
+          "es": "seis",
+          "ru": "шесть"
+        },
+        {
+          "es": "siete",
+          "ru": "семь"
+        },
+        {
+          "es": "ocho",
+          "ru": "восемь"
+        },
+        {
+          "es": "nueve",
+          "ru": "девять"
+        },
+        {
+          "es": "diez",
+          "ru": "десять"
+        }
       ],
       "phrases": [
-        {"es": "Son tres soles.", "ru": "Три соля."},
-        {"es": "Deme dos panes, por favor.", "ru": "Дайте мне два хлеба, пожалуйста."},
-        {"es": "Quiero cuatro empanadas, por favor.", "ru": "Я хочу четыре эмпанады, пожалуйста."},
-        {"es": "Aquí tiene cinco soles.", "ru": "Вот пять солей."},
-        {"es": "Son ocho con diez.", "ru": "Восемь солей десять сентимо."},
-        {"es": "Cuesta nueve soles.", "ru": "Стоит девять солей."}
+        {
+          "es": "¿Cuánto es?",
+          "ru": "Сколько с меня?"
+        },
+        {
+          "es": "Son tres euros.",
+          "ru": "Три евро."
+        },
+        {
+          "es": "¿Cuánto cuesta?",
+          "ru": "Сколько это стоит?"
+        },
+        {
+          "es": "Cuesta nueve euros.",
+          "ru": "Стоит девять евро."
+        },
+        {
+          "es": "Son ocho con diez.",
+          "ru": "Восемь евро десять."
+        },
+        {
+          "es": "Aquí tienes cinco euros.",
+          "ru": "Вот пять евро."
+        },
+        {
+          "es": "¿Me pones dos, por favor?",
+          "ru": "Дай мне две, пожалуйста."
+        }
       ]
     },
     {
       "id": "numeros-2",
       "title": "От одиннадцати до двадцати",
-      "note": "Суммы от 11 до 20 солей встречаются постоянно: за такси, обед или несколько вещей. После целого числа могут добавить con и сентимо.",
+      "note": "Суммы от 11 до 20 евро слышишь каждый день: такси, обед, пара покупок. Центы добавляют через con: doce con cincuenta — 12,50, а можно и без con: tres euros veinte.",
       "vocab": [
-        {"es": "once", "ru": "одиннадцать"},
-        {"es": "doce", "ru": "двенадцать"},
-        {"es": "trece", "ru": "тринадцать"},
-        {"es": "catorce", "ru": "четырнадцать"},
-        {"es": "quince", "ru": "пятнадцать"},
-        {"es": "dieciséis", "ru": "шестнадцать"},
-        {"es": "diecisiete", "ru": "семнадцать"},
-        {"es": "dieciocho", "ru": "восемнадцать"},
-        {"es": "diecinueve", "ru": "девятнадцать"},
-        {"es": "veinte", "ru": "двадцать"}
+        {
+          "es": "once",
+          "ru": "одиннадцать"
+        },
+        {
+          "es": "doce",
+          "ru": "двенадцать"
+        },
+        {
+          "es": "trece",
+          "ru": "тринадцать"
+        },
+        {
+          "es": "catorce",
+          "ru": "четырнадцать"
+        },
+        {
+          "es": "quince",
+          "ru": "пятнадцать"
+        },
+        {
+          "es": "dieciséis",
+          "ru": "шестнадцать"
+        },
+        {
+          "es": "diecisiete",
+          "ru": "семнадцать"
+        },
+        {
+          "es": "dieciocho",
+          "ru": "восемнадцать"
+        },
+        {
+          "es": "diecinueve",
+          "ru": "девятнадцать"
+        },
+        {
+          "es": "veinte",
+          "ru": "двадцать"
+        }
       ],
       "phrases": [
-        {"es": "Son doce con cincuenta.", "ru": "Двенадцать солей пятьдесят сентимо."},
-        {"es": "Cuesta quince con cincuenta.", "ru": "Стоит пятнадцать солей пятьдесят сентимо."},
-        {"es": "Le devuelvo dieciséis soles.", "ru": "Возвращаю вам шестнадцать солей."},
-        {"es": "El taxi cuesta dieciocho soles.", "ru": "Такси стоит восемнадцать солей."},
-        {"es": "Son veinte, por favor.", "ru": "Двадцать, пожалуйста."},
-        {"es": "¿Tiene trece soles?", "ru": "У вас есть тринадцать солей?"}
+        {
+          "es": "Son doce con cincuenta.",
+          "ru": "Двенадцать пятьдесят."
+        },
+        {
+          "es": "Cuesta quince con cincuenta.",
+          "ru": "Стоит пятнадцать пятьдесят."
+        },
+        {
+          "es": "Te devuelvo dieciséis euros.",
+          "ru": "Возвращаю тебе шестнадцать евро."
+        },
+        {
+          "es": "El taxi cuesta dieciocho euros.",
+          "ru": "Такси стоит восемнадцать евро."
+        },
+        {
+          "es": "Son veinte, por favor.",
+          "ru": "Двадцать, пожалуйста."
+        },
+        {
+          "es": "¿Tienes trece euros?",
+          "ru": "У тебя есть тринадцать евро?"
+        },
+        {
+          "es": "Once con diecinueve, gracias.",
+          "ru": "Одиннадцать девятнадцать, спасибо."
+        }
       ]
     },
     {
       "id": "numeros-3",
       "title": "Десятки и составные числа",
-      "note": "После treinta и дальше части числа соединяют словом y: treinta y dos. В ценах это звучит так же, как при обычном счёте.",
+      "note": "От treinta и дальше части числа соединяют через y: treinta y dos. В ценах это звучит точно так же, как при обычном счёте.",
       "vocab": [
-        {"es": "veintiuno", "ru": "двадцать один"},
-        {"es": "treinta", "ru": "тридцать"},
-        {"es": "cuarenta", "ru": "сорок"},
-        {"es": "cincuenta", "ru": "пятьдесят"},
-        {"es": "sesenta", "ru": "шестьдесят"},
-        {"es": "setenta", "ru": "семьдесят"},
-        {"es": "ochenta", "ru": "восемьдесят"},
-        {"es": "noventa", "ru": "девяносто"}
+        {
+          "es": "veintiuno",
+          "ru": "двадцать один"
+        },
+        {
+          "es": "treinta",
+          "ru": "тридцать"
+        },
+        {
+          "es": "cuarenta",
+          "ru": "сорок"
+        },
+        {
+          "es": "cincuenta",
+          "ru": "пятьдесят"
+        },
+        {
+          "es": "sesenta",
+          "ru": "шестьдесят"
+        },
+        {
+          "es": "setenta",
+          "ru": "семьдесят"
+        },
+        {
+          "es": "ochenta",
+          "ru": "восемьдесят"
+        },
+        {
+          "es": "noventa",
+          "ru": "девяносто"
+        }
       ],
       "phrases": [
-        {"es": "Son veintiuno con cincuenta.", "ru": "Двадцать один соль пятьдесят сентимо."},
-        {"es": "Cuesta treinta y dos soles.", "ru": "Стоит тридцать два соля."},
-        {"es": "Le doy cuarenta soles.", "ru": "Я даю вам сорок солей."},
-        {"es": "Son sesenta y cinco.", "ru": "Шестьдесят пять."},
-        {"es": "El cambio es noventa.", "ru": "Сдача — девяносто."},
-        {"es": "Son setenta u ochenta soles.", "ru": "Семьдесят или восемьдесят солей."}
+        {
+          "es": "Son veintiuno con cincuenta.",
+          "ru": "Двадцать один пятьдесят."
+        },
+        {
+          "es": "Cuesta treinta y dos euros.",
+          "ru": "Стоит тридцать два евро."
+        },
+        {
+          "es": "Te doy cuarenta euros.",
+          "ru": "Даю тебе сорок евро."
+        },
+        {
+          "es": "Son sesenta y cinco.",
+          "ru": "Шестьдесят пять."
+        },
+        {
+          "es": "¿Tienes cambio de cincuenta?",
+          "ru": "У тебя есть сдача с пятидесяти?"
+        },
+        {
+          "es": "Son setenta u ochenta euros.",
+          "ru": "Семьдесят или восемьдесят евро."
+        },
+        {
+          "es": "La cena son noventa entre cuatro.",
+          "ru": "Ужин — девяносто на четверых."
+        }
       ]
     },
     {
       "id": "numeros-4",
-      "title": "Сотни и тысячи солей",
-      "note": "Крупные суммы услышите за экскурсию, отель или поездку между городами. Cien обычно говорят ровно «сто», а ciento — перед следующим числом.",
+      "title": "Сотни и тысячи",
+      "note": "Крупные суммы услышите за жильё, экскурсию или билеты на поезд. Ровно «сто» — cien, а перед следующим числом — ciento: ciento veinte.",
       "vocab": [
-        {"es": "cien", "ru": "сто"},
-        {"es": "ciento", "ru": "сто (перед следующим числом)"},
-        {"es": "doscientos", "ru": "двести"},
-        {"es": "trescientos", "ru": "триста"},
-        {"es": "quinientos", "ru": "пятьсот"},
-        {"es": "setecientos", "ru": "семьсот"},
-        {"es": "mil", "ru": "тысяча"},
-        {"es": "mil quinientos", "ru": "тысяча пятьсот"}
+        {
+          "es": "cien",
+          "ru": "сто"
+        },
+        {
+          "es": "ciento",
+          "ru": "сто (перед следующим числом)"
+        },
+        {
+          "es": "doscientos",
+          "ru": "двести"
+        },
+        {
+          "es": "trescientos",
+          "ru": "триста"
+        },
+        {
+          "es": "quinientos",
+          "ru": "пятьсот"
+        },
+        {
+          "es": "setecientos",
+          "ru": "семьсот"
+        },
+        {
+          "es": "mil",
+          "ru": "тысяча"
+        },
+        {
+          "es": "mil quinientos",
+          "ru": "тысяча пятьсот"
+        }
       ],
       "phrases": [
-        {"es": "Cuesta cien soles.", "ru": "Стоит сто солей."},
-        {"es": "Son ciento veinte, señora.", "ru": "Сто двадцать, сеньора."},
-        {"es": "El tour cuesta doscientos soles.", "ru": "Экскурсия стоит двести солей."},
-        {"es": "Le cobro quinientos soles.", "ru": "С вас пятьсот солей."},
-        {"es": "Son mil quinientos soles.", "ru": "Тысяча пятьсот солей."},
-        {"es": "¿Tiene mil soles?", "ru": "У вас есть тысяча солей?"}
+        {
+          "es": "Cuesta cien euros la noche.",
+          "ru": "Стоит сто евро за ночь."
+        },
+        {
+          "es": "Son ciento veinte, señora.",
+          "ru": "Сто двадцать, сеньора."
+        },
+        {
+          "es": "La excursión cuesta doscientos euros.",
+          "ru": "Экскурсия стоит двести евро."
+        },
+        {
+          "es": "Son quinientos euros en total.",
+          "ru": "Всего пятьсот евро."
+        },
+        {
+          "es": "El piso cuesta setecientos al mes.",
+          "ru": "Квартира стоит семьсот в месяц."
+        },
+        {
+          "es": "Son mil quinientos euros.",
+          "ru": "Тысяча пятьсот евро."
+        },
+        {
+          "es": "¿Tienes mil euros en efectivo?",
+          "ru": "У тебя есть тысяча евро наличными?"
+        }
       ]
     },
     {
       "id": "numeros-5",
-      "title": "Деньги, оплата и сдача",
-      "note": "В Перу говорят soles, а мелочь и крупные купюры часто важны при оплате. В кафе можно попросить счёт и чек одной короткой фразой.",
+      "title": "Деньги, касса и сдача",
+      "note": "На кассе и в баре звучат одни и те же короткие реплики. Suelto — это мелочь в кармане, el cambio — размен и сдача, la vuelta — сдача, которую тебе отдают; sencillo и vuelto в Испании не говорят.",
       "vocab": [
-        {"es": "el sol", "ru": "соль, денежная единица Перу"},
-        {"es": "la moneda", "ru": "монета"},
-        {"es": "el billete", "ru": "банкнота"},
-        {"es": "sencillo", "ru": "мелкие деньги, размен"},
-        {"es": "el cambio", "ru": "сдача"},
-        {"es": "la tarjeta", "ru": "карта для оплаты"},
-        {"es": "el efectivo", "ru": "наличные"},
-        {"es": "el recibo", "ru": "чек, квитанция"},
-        {"es": "la cuenta", "ru": "счёт"},
-        {"es": "la propina", "ru": "чаевые"}
+        {
+          "es": "el euro",
+          "ru": "евро"
+        },
+        {
+          "es": "el céntimo",
+          "ru": "цент"
+        },
+        {
+          "es": "el billete",
+          "ru": "банкнота",
+          "hint": "в Испании это же слово — «билет» на транспорт"
+        },
+        {
+          "es": "suelto",
+          "ru": "мелочь, мелкие деньги"
+        },
+        {
+          "es": "el cambio",
+          "ru": "размен, сдача"
+        },
+        {
+          "es": "la vuelta",
+          "ru": "сдача, которую тебе дают"
+        },
+        {
+          "es": "la tarjeta",
+          "ru": "банковская карта"
+        },
+        {
+          "es": "en efectivo",
+          "ru": "наличными"
+        },
+        {
+          "es": "el ticket",
+          "ru": "чек из кассы"
+        },
+        {
+          "es": "justo",
+          "ru": "ровно, без сдачи"
+        }
       ],
       "phrases": [
-        {"es": "¿Cuánto cuesta este jugo en soles?", "ru": "Сколько стоит этот сок в солях?"},
-        {"es": "¿Cuánto es en total?", "ru": "Сколько всего?"},
-        {"es": "¿Tiene sencillo en monedas?", "ru": "У вас есть мелочь монетами?"},
-        {"es": "No tengo sencillo, solo billetes.", "ru": "У меня нет мелких, только купюры."},
-        {"es": "¿Tiene cambio para cien?", "ru": "У вас есть сдача со ста?"},
-        {"es": "¿Con tarjeta o efectivo?", "ru": "Картой или наличными?"},
-        {"es": "La cuenta y el recibo, por favor.", "ru": "Счёт и чек, пожалуйста."},
-        {"es": "¿La propina está incluida?", "ru": "Чаевые включены?"}
+        {
+          "es": "¿Tienes suelto?",
+          "ru": "У тебя есть мелочь?"
+        },
+        {
+          "es": "No tengo cambio de cincuenta.",
+          "ru": "У меня нет размена с пятидесяти."
+        },
+        {
+          "es": "Solo llevo un billete de veinte.",
+          "ru": "У меня только двадцатка."
+        },
+        {
+          "es": "Son ochenta céntimos.",
+          "ru": "Восемьдесят центов."
+        },
+        {
+          "es": "¿Con tarjeta o en efectivo?",
+          "ru": "Картой или наличными?"
+        },
+        {
+          "es": "¿Te cobro?",
+          "ru": "С тебя получить?"
+        },
+        {
+          "es": "Son dos euros justos, ¿quieres ticket?",
+          "ru": "Ровно два евро, чек нужен?"
+        },
+        {
+          "es": "Aquí tienes la vuelta.",
+          "ru": "Вот твоя сдача."
+        }
       ]
     }
   ]

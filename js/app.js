@@ -116,7 +116,7 @@ function renderCourse() {
     <section class="hero fade">
       <div class="hero__row">
         <div>
-          <div class="eyebrow">Испанский для Перу</div>
+          <div class="eyebrow">Кастильский испанский</div>
           <h1 class="page-title">Пять минут в метро</h1>
         </div>
       </div>
@@ -132,9 +132,9 @@ function renderCourse() {
       .map((u) => {
         const uDone = u.lessons.filter((l) => lessonState(l.id)).length;
         return `
-      <article class="card unit">
+      <article class="card unit ${u.bonus ? 'unit--bonus' : ''}">
         <div class="unit__head">
-          <div class="unit__idx">${u.index}</div>
+          <div class="unit__idx">${u.bonus ? '+' : u.index}</div>
           <div>
             <div class="unit__title">${esc(u.title)}</div>
             <div class="unit__sub">${esc(u.subtitle || '')}</div>
@@ -160,6 +160,8 @@ function renderCourse() {
       })
       .join('')}
     <p class="lead" style="margin:var(--space-6) 0">
+      Основной курс — испанский Испании (tú, vosotros, евро, межзубное c/z).
+      Последний блок — только то, чем перуанский отличается: слова-замены, ustedes вместо vosotros, соли, высота.
       Курс работает офлайн: один раз откройте страницу с интернетом, дальше можно учиться без сети.
       ${persistent ? '' : '<br>Внимание: в этом режиме браузер не сохраняет прогресс между запусками.'}
     </p>`;

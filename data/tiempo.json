@@ -1,132 +1,409 @@
 {
   "id": "tiempo",
   "title": "Время, дни и даты",
-  "subtitle": "Как узнать время, договориться о встрече и понять часы работы",
+  "subtitle": "Как узнать время, понять испанский распорядок дня и часы работы",
   "lessons": [
     {
       "id": "tiempo-1",
       "title": "Который час",
-      "note": "Чтобы спросить время, достаточно ¿Qué hora es? После одной говорят es la, а после остальных часов — son las.",
+      "note": "Спросить время — ¿Qué hora es? После одного часа говорят es la, после остальных — son las. El mediodía в Испании — это не строго 12:00, а время обеда, около двух.",
       "vocab": [
-        {"es": "la hora", "ru": "час, время"},
-        {"es": "en punto", "ru": "ровно, без минут"},
-        {"es": "y cuarto", "ru": "и пятнадцать минут"},
-        {"es": "y media", "ru": "и тридцать минут"},
-        {"es": "menos cuarto", "ru": "без четверти"},
-        {"es": "la madrugada", "ru": "раннее утро, ночь до рассвета"},
-        {"es": "el mediodía", "ru": "полдень"},
-        {"es": "la medianoche", "ru": "полночь"}
+        {
+          "es": "la hora",
+          "ru": "час, время"
+        },
+        {
+          "es": "en punto",
+          "ru": "ровно, без минут"
+        },
+        {
+          "es": "y cuarto",
+          "ru": "и пятнадцать минут"
+        },
+        {
+          "es": "y media",
+          "ru": "и тридцать минут"
+        },
+        {
+          "es": "menos cuarto",
+          "ru": "без четверти"
+        },
+        {
+          "es": "la madrugada",
+          "ru": "ночь до рассвета, раннее утро"
+        },
+        {
+          "es": "el mediodía",
+          "ru": "середина дня, время обеда",
+          "hint": "в Испании обедают около двух"
+        },
+        {
+          "es": "la medianoche",
+          "ru": "полночь"
+        }
       ],
       "phrases": [
-        {"es": "¿Qué hora es, por favor?", "ru": "Который час, пожалуйста?"},
-        {"es": "Son las tres y media.", "ru": "Три часа тридцать минут."},
-        {"es": "Nos vemos a las ocho.", "ru": "Увидимся в восемь."},
-        {"es": "Es la una en punto.", "ru": "Ровно час."},
-        {"es": "Abre a las nueve y cuarto.", "ru": "Открывается в четверть десятого."},
-        {"es": "Llego al mediodía.", "ru": "Я приезжаю в полдень."},
-        {"es": "Sale a medianoche.", "ru": "Отправляется в полночь."},
-        {"es": "Son las cinco menos cuarto.", "ru": "Без четверти пять."}
+        {
+          "es": "¿Qué hora es, por favor?",
+          "ru": "Который час, пожалуйста?"
+        },
+        {
+          "es": "Son las tres y media.",
+          "ru": "Половина четвёртого."
+        },
+        {
+          "es": "Es la una en punto.",
+          "ru": "Ровно час."
+        },
+        {
+          "es": "Son las cinco menos cuarto.",
+          "ru": "Без четверти пять."
+        },
+        {
+          "es": "Nos vemos a las ocho y cuarto.",
+          "ru": "Увидимся в четверть девятого."
+        },
+        {
+          "es": "Comemos al mediodía.",
+          "ru": "Обедаем в середине дня."
+        },
+        {
+          "es": "El metro cierra a medianoche.",
+          "ru": "Метро закрывается в полночь."
+        },
+        {
+          "es": "Llegué de madrugada.",
+          "ru": "Я приехал ночью."
+        }
       ]
     },
     {
       "id": "tiempo-2",
-      "title": "Сегодня, завтра и части дня",
-      "note": "Mañana может значить «завтра», а в сочетании por la mañana — «утром». Luego удобно услышать в ответе «потом, позже».",
+      "title": "Части дня и испанский распорядок",
+      "note": "Испанский день сдвинут: обед около двух, ужин в девять-десять вечера, а многие магазины и бары закрыты на сиесту примерно с двух до пяти. Mañana — это и «утро», и «завтра».",
       "vocab": [
-        {"es": "la mañana", "ru": "утро"},
-        {"es": "la noche", "ru": "ночь, вечер"},
-        {"es": "hoy", "ru": "сегодня"},
-        {"es": "mañana", "ru": "завтра"},
-        {"es": "ayer", "ru": "вчера"},
-        {"es": "ahora", "ru": "сейчас"},
-        {"es": "luego", "ru": "потом, позже"},
-        {"es": "de día", "ru": "днём"}
+        {
+          "es": "hoy",
+          "ru": "сегодня"
+        },
+        {
+          "es": "mañana",
+          "ru": "завтра; утро"
+        },
+        {
+          "es": "ayer",
+          "ru": "вчера"
+        },
+        {
+          "es": "ahora",
+          "ru": "сейчас"
+        },
+        {
+          "es": "luego",
+          "ru": "потом, позже"
+        },
+        {
+          "es": "la mañana",
+          "ru": "утро"
+        },
+        {
+          "es": "la tarde",
+          "ru": "время с обеда до вечера"
+        },
+        {
+          "es": "la noche",
+          "ru": "вечер, ночь"
+        },
+        {
+          "es": "la siesta",
+          "ru": "сиеста, перерыв после обеда"
+        },
+        {
+          "es": "la cena",
+          "ru": "ужин",
+          "hint": "в Испании поздний: 21-22 часа"
+        }
       ],
       "phrases": [
-        {"es": "¿Viene hoy o mañana?", "ru": "Вы придёте сегодня или завтра?"},
-        {"es": "Ayer no abrió la tienda.", "ru": "Вчера магазин не открылся."},
-        {"es": "Ahora no hay taxis.", "ru": "Сейчас такси нет."},
-        {"es": "Vuelva luego, por favor.", "ru": "Вернитесь позже, пожалуйста."},
-        {"es": "Trabajo de día.", "ru": "Я работаю днём."},
-        {"es": "Abre por la mañana.", "ru": "Открывается утром."},
-        {"es": "El restaurante cierra por la noche.", "ru": "Ресторан закрывается вечером."}
+        {
+          "es": "¿Vienes hoy o mañana?",
+          "ru": "Придёшь сегодня или завтра?"
+        },
+        {
+          "es": "Ayer no abrieron la tienda.",
+          "ru": "Вчера магазин не открыли."
+        },
+        {
+          "es": "Ahora está cerrado por la siesta.",
+          "ru": "Сейчас закрыто на сиесту."
+        },
+        {
+          "es": "Vuelve luego, por favor.",
+          "ru": "Возвращайся позже, пожалуйста."
+        },
+        {
+          "es": "Por la mañana hay menos gente.",
+          "ru": "Утром людей меньше."
+        },
+        {
+          "es": "Por la tarde abren a las cinco.",
+          "ru": "После обеда открывают в пять."
+        },
+        {
+          "es": "La cena es a las diez de la noche.",
+          "ru": "Ужин в десять вечера."
+        }
       ]
     },
     {
       "id": "tiempo-3",
       "title": "Дни недели",
-      "note": "Дни недели в испанском пишут со строчной буквы. В расписании часто услышите de lunes a viernes — с понедельника по пятницу.",
+      "note": "Дни недели пишут со строчной буквы. В расписании обычно стоит de lunes a viernes, а festivo — праздничный день, когда почти всё закрыто.",
       "vocab": [
-        {"es": "lunes", "ru": "понедельник"},
-        {"es": "martes", "ru": "вторник"},
-        {"es": "miércoles", "ru": "среда"},
-        {"es": "jueves", "ru": "четверг"},
-        {"es": "viernes", "ru": "пятница"},
-        {"es": "sábado", "ru": "суббота"},
-        {"es": "domingo", "ru": "воскресенье"},
-        {"es": "entre semana", "ru": "по будням"}
+        {
+          "es": "lunes",
+          "ru": "понедельник"
+        },
+        {
+          "es": "martes",
+          "ru": "вторник"
+        },
+        {
+          "es": "miércoles",
+          "ru": "среда"
+        },
+        {
+          "es": "jueves",
+          "ru": "четверг"
+        },
+        {
+          "es": "viernes",
+          "ru": "пятница"
+        },
+        {
+          "es": "sábado",
+          "ru": "суббота"
+        },
+        {
+          "es": "domingo",
+          "ru": "воскресенье"
+        },
+        {
+          "es": "entre semana",
+          "ru": "по будням"
+        },
+        {
+          "es": "el fin de semana",
+          "ru": "выходные"
+        },
+        {
+          "es": "el festivo",
+          "ru": "праздничный нерабочий день"
+        }
       ],
       "phrases": [
-        {"es": "Abre de lunes a viernes.", "ru": "Открыто с понедельника по пятницу."},
-        {"es": "Cierra los domingos.", "ru": "По воскресеньям закрыто."},
-        {"es": "Hoy es miércoles.", "ru": "Сегодня среда."},
-        {"es": "¿Abren los sábados?", "ru": "По субботам вы открыты?"},
-        {"es": "Entre semana abre temprano.", "ru": "По будням открывается рано."}
+        {
+          "es": "¿Abrís los sábados?",
+          "ru": "Вы по субботам работаете?"
+        },
+        {
+          "es": "Los domingos cerramos.",
+          "ru": "По воскресеньям мы закрыты."
+        },
+        {
+          "es": "Hoy es miércoles.",
+          "ru": "Сегодня среда."
+        },
+        {
+          "es": "De lunes a viernes abren todo el día.",
+          "ru": "С понедельника по пятницу открыто весь день."
+        },
+        {
+          "es": "El lunes es festivo.",
+          "ru": "В понедельник праздник."
+        },
+        {
+          "es": "Entre semana hay menos gente.",
+          "ru": "По будням людей меньше."
+        },
+        {
+          "es": "El fin de semana está todo lleno.",
+          "ru": "На выходных всё забито."
+        }
       ]
     },
     {
       "id": "tiempo-4",
       "title": "Месяцы и даты",
-      "note": "Дату обычно называют с de: el 14 de octubre. Для бронирования и экскурсий достаточно назвать день и месяц.",
+      "note": "Дату называют через de: el 14 de octubre. В августе в городах многие бары и мастерские закрыты — хозяева уезжают в отпуск.",
       "vocab": [
-        {"es": "enero", "ru": "январь"},
-        {"es": "febrero", "ru": "февраль"},
-        {"es": "marzo", "ru": "март"},
-        {"es": "abril", "ru": "апрель"},
-        {"es": "mayo", "ru": "май"},
-        {"es": "junio", "ru": "июнь"},
-        {"es": "julio", "ru": "июль"},
-        {"es": "agosto", "ru": "август"},
-        {"es": "septiembre", "ru": "сентябрь"},
-        {"es": "octubre", "ru": "октябрь"},
-        {"es": "noviembre", "ru": "ноябрь"},
-        {"es": "diciembre", "ru": "декабрь"}
+        {
+          "es": "enero",
+          "ru": "январь"
+        },
+        {
+          "es": "febrero",
+          "ru": "февраль"
+        },
+        {
+          "es": "marzo",
+          "ru": "март"
+        },
+        {
+          "es": "abril",
+          "ru": "апрель"
+        },
+        {
+          "es": "mayo",
+          "ru": "май"
+        },
+        {
+          "es": "junio",
+          "ru": "июнь"
+        },
+        {
+          "es": "julio",
+          "ru": "июль"
+        },
+        {
+          "es": "agosto",
+          "ru": "август"
+        },
+        {
+          "es": "septiembre",
+          "ru": "сентябрь"
+        },
+        {
+          "es": "octubre",
+          "ru": "октябрь"
+        },
+        {
+          "es": "noviembre",
+          "ru": "ноябрь"
+        },
+        {
+          "es": "diciembre",
+          "ru": "декабрь"
+        }
       ],
       "phrases": [
-        {"es": "La reserva es el 14 de octubre.", "ru": "Бронь на 14 октября."},
-        {"es": "Viajo en noviembre.", "ru": "Я еду в ноябре."},
-        {"es": "¿Hay lugar en septiembre?", "ru": "Есть место в сентябре?"},
-        {"es": "En diciembre cierran más tarde.", "ru": "В декабре закрываются позже."},
-        {"es": "El 14 de octubre, por favor.", "ru": "На 14 октября, пожалуйста."}
+        {
+          "es": "La reserva es el 14 de octubre.",
+          "ru": "Бронь на 14 октября."
+        },
+        {
+          "es": "Viajo en noviembre.",
+          "ru": "Я еду в ноябре."
+        },
+        {
+          "es": "¿Hay sitio en septiembre?",
+          "ru": "Есть места в сентябре?"
+        },
+        {
+          "es": "En agosto muchos bares cierran.",
+          "ru": "В августе многие бары закрыты."
+        },
+        {
+          "es": "El 1 de mayo es festivo.",
+          "ru": "1 мая — праздник."
+        },
+        {
+          "es": "¿Qué día es hoy?",
+          "ru": "Какое сегодня число?"
+        },
+        {
+          "es": "Vuelvo en enero o febrero.",
+          "ru": "Я вернусь в январе или феврале."
+        }
       ]
     },
     {
       "id": "tiempo-5",
-      "title": "Часы работы и длительность",
-      "note": "Для магазина, музея или кафе спросите ¿A qué hora abre? Durar помогает уточнить, сколько займёт дорога или экскурсия.",
+      "title": "Часы работы и сколько это займёт",
+      "note": "Персоналу удобнее отвечать про себя во множественном числе, поэтому спрашивают на vosotros: ¿A qué hora abrís? Многие места делают перерыв в середине дня и снова открываются к пяти.",
       "vocab": [
-        {"es": "abrir", "ru": "открывать, открываться"},
-        {"es": "cerrar", "ru": "закрывать, закрываться"},
-        {"es": "el horario", "ru": "график работы"},
-        {"es": "desde", "ru": "с, начиная с"},
-        {"es": "hasta", "ru": "до, вплоть до"},
-        {"es": "media hora", "ru": "полчаса"},
-        {"es": "el día", "ru": "день"},
-        {"es": "la semana", "ru": "неделя"},
-        {"es": "todos los días", "ru": "каждый день"},
-        {"es": "cada", "ru": "каждый, каждые"},
-        {"es": "temprano", "ru": "рано"},
-        {"es": "tarde", "ru": "поздно"}
+        {
+          "es": "abrir",
+          "ru": "открывать, открываться"
+        },
+        {
+          "es": "cerrar",
+          "ru": "закрывать, закрываться"
+        },
+        {
+          "es": "el horario",
+          "ru": "часы работы"
+        },
+        {
+          "es": "desde",
+          "ru": "с, начиная с"
+        },
+        {
+          "es": "hasta",
+          "ru": "до, вплоть до"
+        },
+        {
+          "es": "media hora",
+          "ru": "полчаса"
+        },
+        {
+          "es": "el rato",
+          "ru": "недолгое время, «минутка»"
+        },
+        {
+          "es": "todos los días",
+          "ru": "каждый день"
+        },
+        {
+          "es": "cada",
+          "ru": "каждый, каждые"
+        },
+        {
+          "es": "temprano",
+          "ru": "рано"
+        },
+        {
+          "es": "tarde",
+          "ru": "поздно"
+        },
+        {
+          "es": "la semana",
+          "ru": "неделя"
+        }
       ],
       "phrases": [
-        {"es": "¿A qué hora abre?", "ru": "Во сколько открывается?"},
-        {"es": "¿A qué hora cierra?", "ru": "Во сколько закрывается?"},
-        {"es": "¿Cuál es el horario?", "ru": "Какой график работы?"},
-        {"es": "Abre desde las ocho hasta las seis.", "ru": "Открыто с восьми до шести."},
-        {"es": "El recorrido dura media hora.", "ru": "Маршрут занимает полчаса."},
-        {"es": "Cierran todos los días.", "ru": "Закрываются каждый день."},
-        {"es": "Cada semana abre más temprano.", "ru": "Каждую неделю открывается раньше."},
-        {"es": "Vuelvo dos días más tarde.", "ru": "Я вернусь на два дня позже."}
+        {
+          "es": "¿A qué hora abrís?",
+          "ru": "Во сколько вы открываетесь?"
+        },
+        {
+          "es": "¿Hasta qué hora estáis abiertos?",
+          "ru": "До которого часа вы работаете?"
+        },
+        {
+          "es": "¿Cuál es el horario?",
+          "ru": "Какие часы работы?"
+        },
+        {
+          "es": "Abrimos desde las nueve hasta las dos.",
+          "ru": "Мы открыты с девяти до двух."
+        },
+        {
+          "es": "Cerramos al mediodía y abrimos por la tarde.",
+          "ru": "Закрываемся в обед и открываем после."
+        },
+        {
+          "es": "Está abierto todos los días.",
+          "ru": "Открыто каждый день."
+        },
+        {
+          "es": "Espera un rato, media hora.",
+          "ru": "Подожди немного, полчаса."
+        },
+        {
+          "es": "Aquí se cena muy tarde.",
+          "ru": "Здесь ужинают очень поздно."
+        }
       ]
     }
   ]

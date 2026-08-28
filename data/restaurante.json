@@ -1,16 +1,20 @@
 {
   "id": "restaurante",
-  "title": "Ресторан: заказ и счёт",
-  "subtitle": "Как сесть за столик, сделать заказ и оплатить его",
+  "title": "Бар и ресторан: заказ и счёт",
+  "subtitle": "Как сесть, заказать по-испански и попросить счёт",
   "lessons": [
     {
       "id": "restaurante-1",
       "title": "Войти и сесть",
-      "note": "При входе сразу скажите, сколько вас. «La carta» в Перу — меню; попросите её, если её не принесли.",
+      "note": "В Испании в баре к незнакомому официанту нормально сразу на tú. Скажите, сколько вас, и спросите, где можно сесть: у стойки, внутри или на террасе.",
       "vocab": [
         {
           "es": "una mesa para dos",
           "ru": "столик на двоих"
+        },
+        {
+          "es": "la mesa",
+          "ru": "стол, столик"
         },
         {
           "es": "¿está libre?",
@@ -18,28 +22,34 @@
         },
         {
           "es": "la carta",
-          "ru": "меню",
-          "hint": "так обычно называют меню в кафе и ресторанах"
+          "ru": "меню со всеми блюдами",
+          "hint": "меню как список блюд — это la carta, а el menú в Испании чаще комплексный обед"
         },
         {
-          "es": "la reserva",
-          "ru": "бронь, резервирование"
+          "es": "la barra",
+          "ru": "барная стойка",
+          "hint": "у стойки часто дешевле, чем за столиком"
         },
         {
-          "es": "esperar",
-          "ru": "ждать"
+          "es": "la terraza",
+          "ru": "терраса, столики на улице"
         },
         {
-          "es": "el asiento",
-          "ru": "место для сидения"
+          "es": "dentro",
+          "ru": "внутри"
         },
         {
-          "es": "ocupado",
-          "ru": "занятый"
+          "es": "fuera",
+          "ru": "на улице, снаружи"
         },
         {
-          "es": "disponible",
-          "ru": "свободный, доступный"
+          "es": "somos dos",
+          "ru": "нас двое"
+        },
+        {
+          "es": "vale",
+          "ru": "хорошо, ладно",
+          "hint": "главное слово-подтверждение в Испании, вместо «está bien»"
         }
       ],
       "phrases": [
@@ -48,201 +58,214 @@
           "ru": "Столик на двоих, пожалуйста."
         },
         {
-          "es": "¿Esta mesa está libre?",
+          "es": "¿Está libre esta mesa?",
           "ru": "Этот столик свободен?"
         },
         {
-          "es": "¿Tiene una mesa disponible?",
-          "ru": "У вас есть свободный столик?"
+          "es": "¿Nos traes la carta?",
+          "ru": "Принесёшь нам меню?"
         },
         {
-          "es": "Tengo una reserva.",
-          "ru": "У меня есть бронь."
+          "es": "Somos dos, en la terraza.",
+          "ru": "Нас двое, на террасе."
         },
         {
-          "es": "¿Podemos esperar una mesa?",
-          "ru": "Мы можем подождать столик?"
+          "es": "¿Podemos comer fuera?",
+          "ru": "Мы можем поесть на улице?"
         },
         {
-          "es": "¿Dónde está nuestro asiento?",
-          "ru": "Где наше место?"
+          "es": "Dentro está bien, gracias.",
+          "ru": "Внутри хорошо, спасибо."
         },
         {
-          "es": "¿Me da la carta, por favor?",
-          "ru": "Дайте мне меню, пожалуйста."
+          "es": "¿Se puede comer en la barra?",
+          "ru": "У стойки поесть можно?"
         },
         {
-          "es": "El asiento está ocupado.",
-          "ru": "Это место занято."
+          "es": "Vale, muchas gracias.",
+          "ru": "Хорошо, большое спасибо."
         }
       ]
     },
     {
       "id": "restaurante-2",
-      "title": "Заказать",
-      "note": "«Quiero» звучит нормально в повседневном заказе. «Quisiera» — чуть мягче и вежливее.",
+      "title": "Заказать в баре",
+      "note": "Заказ в Испании звучит как «¿Me pones…?» (на tú) или «¿Me pone…?» (на usted, в более официальном месте). Вода из-под крана — agua del grifo, её обычно приносят бесплатно.",
       "vocab": [
         {
-          "es": "quiero",
-          "ru": "я хочу"
+          "es": "¿me pones...?",
+          "ru": "нальёшь/дашь мне…?",
+          "hint": "самый частый способ заказать в баре, на tú"
         },
         {
-          "es": "quisiera",
-          "ru": "я хотел(а) бы"
+          "es": "¿me pone...?",
+          "ru": "нальёте/дадите мне…?",
+          "hint": "та же просьба на usted — для ресторанов и людей постарше"
         },
         {
           "es": "para mí",
           "ru": "мне, для меня"
         },
         {
-          "es": "sin",
-          "ru": "без"
+          "es": "lo mismo",
+          "ru": "то же самое"
         },
         {
-          "es": "con",
-          "ru": "с"
-        },
-        {
-          "es": "¿qué me recomienda?",
-          "ru": "что вы мне посоветуете?"
-        },
-        {
-          "es": "pedir",
-          "ru": "заказывать, просить"
-        },
-        {
-          "es": "la porción",
-          "ru": "порция"
-        }
-      ],
-      "phrases": [
-        {
-          "es": "Quiero pedir, por favor.",
-          "ru": "Я хочу сделать заказ, пожалуйста."
-        },
-        {
-          "es": "Quisiera una porción para mí.",
-          "ru": "Я хотел(а) бы одну порцию для себя."
-        },
-        {
-          "es": "Quiero algo sin cebolla.",
-          "ru": "Я хочу что-нибудь без лука."
-        },
-        {
-          "es": "Con bastante limón, por favor.",
-          "ru": "С большим количеством лимона, пожалуйста."
-        },
-        {
-          "es": "¿Qué me recomienda hoy?",
-          "ru": "Что вы посоветуете сегодня?"
-        },
-        {
-          "es": "¿Puedo pedir otra porción?",
-          "ru": "Можно заказать ещё одну порцию?"
-        },
-        {
-          "es": "Quisiera pedir para mí.",
-          "ru": "Я хотел(а) бы заказать для себя."
-        },
-        {
-          "es": "¿Con o sin cebolla?",
-          "ru": "С луком или без?"
-        }
-      ]
-    },
-    {
-      "id": "restaurante-3",
-      "title": "Уточнить блюдо",
-      "note": "В Перу часто стоит заранее спросить про остроту: соусы и ají могут быть заметно острыми. Если есть ограничение в еде, говорите о нём до заказа.",
-      "vocab": [
-        {
-          "es": "¿es picante?",
-          "ru": "оно острое?"
-        },
-        {
-          "es": "¿qué trae?",
-          "ru": "что туда входит?"
-        },
-        {
-          "es": "¿tiene carne?",
-          "ru": "там есть мясо?"
-        },
-        {
-          "es": "soy vegetariano",
-          "ru": "я вегетарианец"
-        },
-        {
-          "es": "sin azúcar",
-          "ru": "без сахара"
+          "es": "para compartir",
+          "ru": "чтобы поделить на всех",
+          "hint": "в Испании нормально заказывать одно блюдо на двоих"
         },
         {
           "es": "sin hielo",
           "ru": "без льда"
         },
         {
-          "es": "la salsa",
-          "ru": "соус"
+          "es": "agua del grifo",
+          "ru": "вода из-под крана"
         },
         {
-          "es": "contener",
-          "ru": "содержать"
+          "es": "una jarra de agua",
+          "ru": "кувшин воды"
+        },
+        {
+          "es": "pedir",
+          "ru": "заказывать, просить"
+        },
+        {
+          "es": "venga",
+          "ru": "давай, ну ладно",
+          "hint": "слово-связка: согласие или «поехали»"
         }
       ],
       "phrases": [
         {
-          "es": "¿Este plato es picante?",
-          "ru": "Это блюдо острое?"
+          "es": "¿Me pones una caña, por favor?",
+          "ru": "Нальёшь мне бокал пива, пожалуйста?"
         },
         {
-          "es": "¿Qué trae esta sopa?",
-          "ru": "Что входит в этот суп?"
+          "es": "¿Me pone un café con leche?",
+          "ru": "Сделаете мне кофе с молоком?"
         },
         {
-          "es": "¿Tiene carne o pescado?",
-          "ru": "Там есть мясо или рыба?"
+          "es": "Para mí lo mismo, gracias.",
+          "ru": "Мне то же самое, спасибо."
         },
         {
-          "es": "Soy vegetariano, sin carne.",
-          "ru": "Я вегетарианец, без мяса."
+          "es": "Una ración para compartir.",
+          "ru": "Одну порцию на двоих."
         },
         {
-          "es": "Mi jugo, sin azúcar, por favor.",
-          "ru": "Мой сок без сахара, пожалуйста."
+          "es": "Agua del grifo, por favor.",
+          "ru": "Воду из-под крана, пожалуйста."
         },
         {
-          "es": "Agua sin hielo, por favor.",
-          "ru": "Воду без льда, пожалуйста."
+          "es": "¿Nos pones una jarra de agua?",
+          "ru": "Принесёшь нам кувшин воды?"
         },
         {
-          "es": "¿La salsa contiene carne?",
-          "ru": "В соусе есть мясо?"
+          "es": "Un refresco sin hielo.",
+          "ru": "Лимонад без льда."
         },
         {
-          "es": "¿Puede traerlo sin salsa?",
-          "ru": "Можете принести это без соуса?"
+          "es": "Venga, ya podemos pedir.",
+          "ru": "Давай, мы готовы заказать."
+        }
+      ]
+    },
+    {
+      "id": "restaurante-3",
+      "title": "Menú del día",
+      "note": "Днём в Испании почти везде есть menú del día: первое, второе и десерт, хлеб и напиток включены. Спрашивайте, что есть de primero и de segundo.",
+      "vocab": [
+        {
+          "es": "el menú del día",
+          "ru": "комплексный обед дня"
+        },
+        {
+          "es": "el menú",
+          "ru": "комплексный обед",
+          "hint": "не путайте: список блюд — это la carta"
+        },
+        {
+          "es": "el primero",
+          "ru": "первое блюдо"
+        },
+        {
+          "es": "el segundo",
+          "ru": "второе блюдо"
+        },
+        {
+          "es": "el postre",
+          "ru": "десерт"
+        },
+        {
+          "es": "de primero",
+          "ru": "на первое"
+        },
+        {
+          "es": "de segundo",
+          "ru": "на второе"
+        },
+        {
+          "es": "¿está incluido?",
+          "ru": "это включено?"
+        },
+        {
+          "es": "la bebida",
+          "ru": "напиток"
+        },
+        {
+          "es": "elegir",
+          "ru": "выбирать"
+        }
+      ],
+      "phrases": [
+        {
+          "es": "¿Tenéis menú del día?",
+          "ru": "У вас есть обед дня?"
+        },
+        {
+          "es": "¿Qué hay de primero?",
+          "ru": "Что есть на первое?"
+        },
+        {
+          "es": "De primero, gazpacho.",
+          "ru": "На первое гаспачо."
+        },
+        {
+          "es": "De segundo, pollo, por favor.",
+          "ru": "На второе курицу, пожалуйста."
+        },
+        {
+          "es": "¿El postre está incluido?",
+          "ru": "Десерт включён?"
+        },
+        {
+          "es": "¿La bebida va incluida?",
+          "ru": "Напиток входит?"
+        },
+        {
+          "es": "¿Puedo elegir dos primeros?",
+          "ru": "Можно выбрать два первых блюда?"
+        },
+        {
+          "es": "El menú son doce euros.",
+          "ru": "Обед стоит двенадцать евро."
         }
       ]
     },
     {
       "id": "restaurante-4",
-      "title": "Попросить в процессе",
-      "note": "Короткое «¿Me trae…?» — вежливый способ попросить официанта принести что-то. Для ещё одной вещи используйте «otro» или «otra» по ситуации.",
+      "title": "Уточнить и попросить",
+      "note": "«¿Qué lleva?» — универсальный вопрос о составе блюда. Туалет в заведении — el servicio или los servicios.",
       "vocab": [
         {
-          "es": "más agua",
-          "ru": "ещё воды"
+          "es": "¿qué lleva?",
+          "ru": "что в этом блюде?"
         },
         {
-          "es": "la sal",
-          "ru": "соль"
-        },
-        {
-          "es": "otro",
-          "ru": "ещё один, другой"
-        },
-        {
-          "es": "¿me trae...?",
-          "ru": "принесёте мне…?"
+          "es": "¿me traes...?",
+          "ru": "принесёшь мне…?"
         },
         {
           "es": "la servilleta",
@@ -253,119 +276,148 @@
           "ru": "вилка"
         },
         {
+          "es": "el cuchillo",
+          "ru": "нож"
+        },
+        {
           "es": "la cuchara",
           "ru": "ложка"
         },
         {
-          "es": "necesitar",
-          "ru": "нуждаться, нуждаться в"
+          "es": "la sal",
+          "ru": "соль"
+        },
+        {
+          "es": "el aceite",
+          "ru": "масло (оливковое)"
+        },
+        {
+          "es": "el servicio",
+          "ru": "туалет",
+          "hint": "часто спрашивают в множественном числе: ¿dónde están los servicios?"
+        },
+        {
+          "es": "el vinagre",
+          "ru": "уксус"
         }
       ],
       "phrases": [
         {
-          "es": "¿Me trae más agua, por favor?",
-          "ru": "Принесёте ещё воды, пожалуйста?"
+          "es": "¿Qué lleva este plato?",
+          "ru": "Что в этом блюде?"
         },
         {
-          "es": "¿Me pasa la sal, por favor?",
-          "ru": "Передадите соль, пожалуйста?"
+          "es": "¿Lleva mucho picante?",
+          "ru": "Там много острого?"
         },
         {
-          "es": "Quisiera otro tenedor, por favor.",
-          "ru": "Я хотел(а) бы ещё одну вилку, пожалуйста."
+          "es": "¿Me traes una servilleta?",
+          "ru": "Принесёшь салфетку?"
         },
         {
-          "es": "¿Me trae otra servilleta?",
-          "ru": "Принесёте ещё одну салфетку?"
+          "es": "Nos falta un tenedor.",
+          "ru": "Нам не хватает вилки."
         },
         {
-          "es": "Necesito un tenedor limpio.",
-          "ru": "Мне нужна чистая вилка."
+          "es": "¿Me pasas la sal?",
+          "ru": "Передашь соль?"
         },
         {
-          "es": "¿Me trae una cuchara?",
-          "ru": "Принесёте мне ложку?"
+          "es": "Un cuchillo y una cuchara.",
+          "ru": "Нож и ложку."
         },
         {
-          "es": "¿Puede traer más agua?",
-          "ru": "Можете принести ещё воды?"
+          "es": "¿Dónde están los servicios?",
+          "ru": "Где туалет?"
         },
         {
-          "es": "Otro, por favor.",
-          "ru": "Ещё один, пожалуйста."
+          "es": "Aceite y vinagre, por favor.",
+          "ru": "Масло и уксус, пожалуйста."
         }
       ]
     },
     {
       "id": "restaurante-5",
       "title": "Счёт и оплата",
-      "note": "Попросите счёт после еды: это не считается невежливым. «Para llevar» нужно и при заказе еды навынос.",
+      "note": "Счёт просят словами «¿Nos cobras?» (на tú) или «¿Nos cobra?» (на usted) — это звучит естественнее, чем «la cuenta» в баре. Чаевые в Испании необязательны: оставляют мелочь.",
       "vocab": [
         {
           "es": "la cuenta, por favor",
           "ru": "счёт, пожалуйста"
         },
         {
-          "es": "¿está incluido?",
-          "ru": "это включено?"
+          "es": "¿nos cobras?",
+          "ru": "посчитаешь нас?",
+          "hint": "самый частый способ попросить счёт, на tú"
         },
         {
-          "es": "con tarjeta",
-          "ru": "картой"
+          "es": "¿nos cobra?",
+          "ru": "посчитаете нас?",
+          "hint": "то же на usted"
+        },
+        {
+          "es": "¿se puede pagar con tarjeta?",
+          "ru": "картой заплатить можно?"
         },
         {
           "es": "para llevar",
           "ru": "навынос"
         },
         {
-          "es": "la propina",
-          "ru": "чаевые"
+          "es": "todo junto",
+          "ru": "всё вместе, одним счётом"
         },
         {
-          "es": "pagar",
-          "ru": "платить"
+          "es": "por separado",
+          "ru": "раздельно"
         },
         {
-          "es": "el recibo",
-          "ru": "чек, квитанция"
+          "es": "la vuelta",
+          "ru": "сдача",
+          "hint": "в Испании сдача — la vuelta или el cambio, не «vuelto»"
         },
         {
-          "es": "dividir",
-          "ru": "делить, разделить"
+          "es": "el tique",
+          "ru": "чек"
+        },
+        {
+          "es": "el euro",
+          "ru": "евро",
+          "hint": "цены говорят так: doce con cincuenta — 12,50"
         }
       ],
       "phrases": [
         {
-          "es": "La cuenta, por favor.",
-          "ru": "Счёт, пожалуйста."
+          "es": "¿Nos cobras, por favor?",
+          "ru": "Посчитаешь нас, пожалуйста?"
         },
         {
-          "es": "¿Está incluido el servicio?",
-          "ru": "Обслуживание включено?"
+          "es": "¿Nos cobra cuando pueda?",
+          "ru": "Посчитаете нас, когда сможете?"
         },
         {
-          "es": "Pago con tarjeta.",
-          "ru": "Я плачу картой."
+          "es": "¿Se puede pagar con tarjeta?",
+          "ru": "Картой заплатить можно?"
         },
         {
-          "es": "Es para llevar.",
+          "es": "La cuenta, todo junto, por favor.",
+          "ru": "Счёт, всё вместе, пожалуйста."
+        },
+        {
+          "es": "Mejor por separado.",
+          "ru": "Лучше раздельно."
+        },
+        {
+          "es": "Son doce euros con cincuenta.",
+          "ru": "Двенадцать евро пятьдесят."
+        },
+        {
+          "es": "¿Me das el tique y la vuelta?",
+          "ru": "Дашь мне чек и сдачу?"
+        },
+        {
+          "es": "Esto es para llevar.",
           "ru": "Это навынос."
-        },
-        {
-          "es": "¿Incluye la propina?",
-          "ru": "Чаевые включены?"
-        },
-        {
-          "es": "¿Puede dividir la cuenta?",
-          "ru": "Можете разделить счёт?"
-        },
-        {
-          "es": "Necesito el recibo, por favor.",
-          "ru": "Мне нужен чек, пожалуйста."
-        },
-        {
-          "es": "¿Dónde puedo pagar?",
-          "ru": "Где я могу заплатить?"
         }
       ]
     }

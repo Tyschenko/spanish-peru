@@ -409,6 +409,14 @@ h1.page-title {
   background: var(--color-primary-soft);
   color: var(--color-primary);
 }
+.unit--bonus {
+  border-color: var(--color-gold);
+  background: linear-gradient(160deg, var(--color-gold-soft), var(--color-surface) 60%);
+}
+.unit--bonus .unit__idx {
+  background: var(--color-gold);
+  color: var(--color-text-inverse);
+}
 .unit__title {
   font-size: var(--text-base);
   font-weight: 800;

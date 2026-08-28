@@ -1,126 +1,133 @@
 {
   "id": "ciudad",
-  "title": "Город, такси и транспорт",
+  "title": "Город и транспорт",
   "subtitle": "Спросить дорогу, доехать и понимать короткие указания",
   "lessons": [
     {
       "id": "ciudad-1",
       "title": "Спросить дорогу",
-      "note": "В городе чаще всего достаточно назвать место и спросить cómo llego. Две cuadры — это два квартала, а не точное расстояние в метрах.",
+      "note": "Начните с perdona (на tú) — на улице в Испании так обращаются и к незнакомым. La manzana — это квартал между улицами; в разговоре чаще говорят просто «через две улицы».",
       "vocab": [
-        {"es": "¿cómo llego a...?", "ru": "как мне добраться до...?"},
-        {"es": "lejos", "ru": "далеко"},
-        {"es": "por aquí", "ru": "здесь, в эту сторону"},
-        {"es": "a pie", "ru": "пешком"},
-        {"es": "la cuadra", "ru": "квартал"},
+        {"es": "¿cómo llego a...?", "ru": "как мне дойти до...?"},
+        {"es": "¿está lejos?", "ru": "это далеко?"},
+        {"es": "la calle", "ru": "улица"},
+        {"es": "la plaza", "ru": "площадь"},
         {"es": "la esquina", "ru": "угол улицы"},
-        {"es": "derecho", "ru": "прямо"},
-        {"es": "la derecha", "ru": "правая сторона"},
-        {"es": "la izquierda", "ru": "левая сторона"}
+        {"es": "la manzana", "ru": "квартал"},
+        {"es": "todo recto", "ru": "прямо"},
+        {"es": "a la derecha", "ru": "направо"},
+        {"es": "a la izquierda", "ru": "налево"},
+        {"es": "por aquí", "ru": "здесь, в этой стороне"}
       ],
       "phrases": [
-        {"es": "¿Cómo llego a la plaza?", "ru": "Как мне добраться до площади?"},
-        {"es": "¿Está lejos desde aquí?", "ru": "Отсюда далеко?"},
-        {"es": "¿Es por aquí la farmacia?", "ru": "Аптека в эту сторону?"},
-        {"es": "Voy a pie hasta el mercado.", "ru": "Я иду пешком до рынка."},
-        {"es": "En la esquina, siga derecho.", "ru": "На углу идите прямо."},
-        {"es": "Está a la derecha.", "ru": "Это справа."},
-        {"es": "La iglesia queda a la izquierda.", "ru": "Церковь находится слева."}
+        {"es": "Perdona, ¿cómo llego a la plaza?", "ru": "Извини, как дойти до площади?"},
+        {"es": "¿Está lejos de aquí?", "ru": "Это далеко отсюда?"},
+        {"es": "Todo recto y luego a la derecha.", "ru": "Прямо, потом направо."},
+        {"es": "Está en la esquina, a la izquierda.", "ru": "Это на углу, слева."},
+        {"es": "La plaza está a dos manzanas.", "ru": "Площадь через два квартала."},
+        {"es": "¿Esta calle va por aquí?", "ru": "Эта улица идёт в эту сторону?"},
+        {"es": "No está lejos, cinco minutos.", "ru": "Недалеко, пять минут."}
       ]
     },
     {
       "id": "ciudad-2",
       "title": "Нужные места в городе",
-      "note": "Фармацевту и прохожему можно просто показать название места на телефоне. Baño — самое нужное слово для туалета вне отеля.",
+      "note": "Туалет в заведении — los servicios (в отеле и в доме — el baño). Correos — это почта, слово без артикля в обиходе. Мелкую воду и билеты удобно брать в киоске.",
       "vocab": [
-        {"es": "el baño", "ru": "туалет"},
-        {"es": "la farmacia", "ru": "аптека"},
-        {"es": "el mercado", "ru": "рынок"},
         {"es": "el cajero", "ru": "банкомат"},
-        {"es": "la plaza", "ru": "площадь"},
-        {"es": "la estación", "ru": "станция"},
-        {"es": "el aeropuerto", "ru": "аэропорт"},
-        {"es": "la iglesia", "ru": "церковь"}
+        {"es": "el banco", "ru": "банк"},
+        {"es": "los servicios", "ru": "туалет", "hint": "в кафе и на вокзале говорят так"},
+        {"es": "el quiosco", "ru": "киоск"},
+        {"es": "correos", "ru": "почта"},
+        {"es": "el centro", "ru": "центр"},
+        {"es": "la catedral", "ru": "собор"},
+        {"es": "el museo", "ru": "музей"},
+        {"es": "el parque", "ru": "парк"}
       ],
       "phrases": [
-        {"es": "¿Dónde está el baño, por favor?", "ru": "Где туалет, пожалуйста?"},
-        {"es": "Hay una farmacia junto al mercado.", "ru": "Аптека рядом с рынком."},
-        {"es": "El cajero está cerca de la plaza.", "ru": "Банкомат рядом с площадью."},
-        {"es": "La estación queda cerca del aeropuerto.", "ru": "Станция находится рядом с аэропортом."},
-        {"es": "La iglesia está frente al mercado.", "ru": "Церковь напротив рынка."}
+        {"es": "¿Hay un cajero por aquí cerca?", "ru": "Тут рядом есть банкомат?"},
+        {"es": "Perdona, ¿dónde están los servicios?", "ru": "Извини, где туалет?"},
+        {"es": "El museo está al lado de la catedral.", "ru": "Музей рядом с собором."},
+        {"es": "Compro agua en el quiosco.", "ru": "Куплю воду в киоске."},
+        {"es": "¿Correos y el banco están en el centro?", "ru": "Почта и банк в центре?"},
+        {"es": "El parque está a diez minutos.", "ru": "Парк в десяти минутах."}
       ]
     },
     {
       "id": "ciudad-3",
-      "title": "Такси",
-      "note": "Лучше договориться о цене до поездки. Para aquí и espere un momento — обычные короткие просьбы к водителю.",
+      "title": "Метро и автобус",
+      "note": "В Испании говорят coger el metro, coger el autobús — это абсолютно нормальный глагол (в Латинской Америке его избегают). На один раз берут billete sencillo, но выгоднее tarjeta de transporte из автомата.",
       "vocab": [
-        {"es": "el taxi", "ru": "такси"},
-        {"es": "cobrar", "ru": "брать плату"},
-        {"es": "parar", "ru": "останавливать"},
-        {"es": "esperar", "ru": "ждать"},
-        {"es": "la dirección", "ru": "адрес"},
-        {"es": "el tráfico", "ru": "дорожное движение, пробки"},
-        {"es": "la ruta", "ru": "маршрут"},
-        {"es": "el taxista", "ru": "водитель такси"},
-        {"es": "el celular", "ru": "мобильный телефон", "hint": "так говорят в Перу"}
+        {"es": "coger", "ru": "брать, садиться (в транспорт)", "hint": "в Испании обычное слово"},
+        {"es": "el metro", "ru": "метро"},
+        {"es": "el autobús", "ru": "автобус"},
+        {"es": "el billete sencillo", "ru": "билет в одну сторону"},
+        {"es": "la tarjeta de transporte", "ru": "транспортная карта"},
+        {"es": "la parada", "ru": "остановка"},
+        {"es": "la estación", "ru": "станция, вокзал"},
+        {"es": "la línea", "ru": "линия, ветка"},
+        {"es": "la máquina", "ru": "автомат"},
+        {"es": "bajarse", "ru": "выходить (из транспорта)"}
       ],
       "phrases": [
-        {"es": "¿Cuánto me cobra al aeropuerto?", "ru": "Сколько возьмёте до аэропорта?"},
-        {"es": "¿Me puede llevar a esta dirección?", "ru": "Можете отвезти меня по этому адресу?"},
-        {"es": "Pare aquí, por favor.", "ru": "Остановите здесь, пожалуйста."},
-        {"es": "Espere un momento, por favor.", "ru": "Подождите минутку, пожалуйста."},
-        {"es": "El tráfico está muy pesado.", "ru": "Сильные пробки."},
-        {"es": "Siga esta ruta, por favor.", "ru": "Езжайте этим маршрутом, пожалуйста."},
-        {"es": "El taxista conoce la dirección.", "ru": "Водитель знает адрес."},
-        {"es": "La dirección está en mi celular.", "ru": "Адрес у меня в телефоне."}
+        {"es": "¿Puedo coger el metro hasta el centro?", "ru": "Могу доехать до центра на метро?"},
+        {"es": "Un billete sencillo, por favor.", "ru": "Один билет в одну сторону, пожалуйста."},
+        {"es": "¿Dónde está la parada del autobús?", "ru": "Где автобусная остановка?"},
+        {"es": "Compra la tarjeta de transporte en la máquina.", "ru": "Купи транспортную карту в автомате."},
+        {"es": "Es la línea dos, tres paradas.", "ru": "Это вторая линия, три остановки."},
+        {"es": "Me bajo en la próxima estación.", "ru": "Я выхожу на следующей станции."}
       ]
     },
     {
       "id": "ciudad-4",
-      "title": "Автобус и поездки между городами",
-      "note": "В Перу проезд и билет обычно называют pasaje. В терминале важнее всего уточнить время отправления, место и багаж.",
+      "title": "Такси",
+      "note": "С таксистом можно и на tú, и на usted — обе формы звучат нормально. Pare aquí вежливее, чем просто «стоп», а сумму спрашивают как ¿cuánto sería?",
       "vocab": [
-        {"es": "el pasaje", "ru": "билет, стоимость проезда", "hint": "так говорят в Перу"},
-        {"es": "el terminal", "ru": "автовокзал, терминал"},
-        {"es": "salir", "ru": "отправляться"},
-        {"es": "demorar", "ru": "занимать по времени"},
-        {"es": "el asiento", "ru": "место, сиденье"},
-        {"es": "el bus", "ru": "автобус", "hint": "обычное слово в Перу"},
-        {"es": "el equipaje", "ru": "багаж"},
-        {"es": "directo", "ru": "прямой, без пересадок"}
+        {"es": "el taxi", "ru": "такси"},
+        {"es": "¿me llevas a...?", "ru": "довезёшь меня до...?"},
+        {"es": "la dirección", "ru": "адрес"},
+        {"es": "el taxímetro", "ru": "счётчик"},
+        {"es": "el maletero", "ru": "багажник"},
+        {"es": "pare aquí", "ru": "остановите здесь"},
+        {"es": "¿cuánto sería?", "ru": "сколько будет?"},
+        {"es": "el aeropuerto", "ru": "аэропорт"},
+        {"es": "el atasco", "ru": "пробка"},
+        {"es": "el trayecto", "ru": "поездка, путь"}
       ],
       "phrases": [
-        {"es": "¿Cuánto cuesta el pasaje?", "ru": "Сколько стоит билет?"},
-        {"es": "¿A qué hora sale el bus?", "ru": "Во сколько отправляется автобус?"},
-        {"es": "¿Cuánto demora el viaje directo?", "ru": "Сколько занимает прямая поездка?"},
-        {"es": "Quiero un asiento junto a ventana.", "ru": "Мне нужно место у окна."},
-        {"es": "¿Dónde queda el terminal?", "ru": "Где находится автовокзал?"},
-        {"es": "Mi equipaje va abajo.", "ru": "Мой багаж едет внизу."}
+        {"es": "¿Me llevas al aeropuerto?", "ru": "Довезёшь меня до аэропорта?"},
+        {"es": "Esta es la dirección, por favor.", "ru": "Вот адрес, пожалуйста."},
+        {"es": "Pare aquí, en la esquina.", "ru": "Остановите здесь, на углу."},
+        {"es": "¿Cuánto sería hasta el centro?", "ru": "Сколько будет до центра?"},
+        {"es": "¿Puede abrir el maletero?", "ru": "Можете открыть багажник?"},
+        {"es": "Hay atasco, el trayecto es largo.", "ru": "Пробка, путь долгий."},
+        {"es": "Mire el taxímetro, por favor.", "ru": "Посмотрите на счётчик, пожалуйста."}
       ]
     },
     {
       "id": "ciudad-5",
-      "title": "Что вам скажут в дороге",
-      "note": "Это готовые короткие реплики, которые полезно узнавать на слух. Не пытайтесь переводить каждое слово: ловите направление или действие.",
+      "title": "Что вам ответят в дороге",
+      "note": "Ответы на улице короткие и почти всегда на tú: sigue, coge, cruza, gira. Если слышите no se puede pasar — дороги там нет, ищите обход.",
       "vocab": [
-        {"es": "siga", "ru": "идите дальше, продолжайте"},
-        {"es": "no se puede pasar", "ru": "прохода нет, пройти нельзя"},
-        {"es": "suba", "ru": "заходите, поднимайтесь"},
-        {"es": "baje", "ru": "выходите, спускайтесь"},
-        {"es": "ya llegamos", "ru": "мы уже приехали"},
-        {"es": "cerrado", "ru": "закрыто"},
-        {"es": "el desvío", "ru": "объезд, обход"},
-        {"es": "el aviso", "ru": "объявление, предупреждение"}
+        {"es": "sigue todo recto", "ru": "иди прямо"},
+        {"es": "está a dos calles", "ru": "это через две улицы"},
+        {"es": "la segunda a la derecha", "ru": "вторая направо"},
+        {"es": "no se puede pasar", "ru": "пройти нельзя"},
+        {"es": "ya hemos llegado", "ru": "мы уже приехали"},
+        {"es": "cruza", "ru": "перейди"},
+        {"es": "gira", "ru": "поверни"},
+        {"es": "al final de la calle", "ru": "в конце улицы"},
+        {"es": "enfrente", "ru": "напротив"},
+        {"es": "detrás", "ru": "позади, за"}
       ],
       "phrases": [
-        {"es": "Siga derecho dos cuadras.", "ru": "Идите прямо два квартала."},
-        {"es": "Está a dos cuadras.", "ru": "Это в двух кварталах."},
-        {"es": "No se puede pasar por aquí.", "ru": "Здесь нельзя пройти."},
-        {"es": "Suba al bus, por favor.", "ru": "Заходите в автобус, пожалуйста."},
-        {"es": "Baje en la próxima esquina.", "ru": "Выходите на следующем углу."},
-        {"es": "Ya llegamos al terminal.", "ru": "Мы уже приехали к терминалу."},
-        {"es": "Está cerrado por el desvío.", "ru": "Закрыто из-за объезда."}
+        {"es": "Sigue todo recto y cruza la plaza.", "ru": "Иди прямо и перейди площадь."},
+        {"es": "Está a dos calles de aquí.", "ru": "Это через две улицы отсюда."},
+        {"es": "Coge la segunda a la derecha.", "ru": "Поверни на вторую направо."},
+        {"es": "Ahora no se puede pasar, hay obras.", "ru": "Сейчас пройти нельзя, ремонт."},
+        {"es": "Ya hemos llegado, son doce con cincuenta.", "ru": "Мы приехали, двенадцать пятьдесят."},
+        {"es": "Gira a la izquierda al final de la calle.", "ru": "Поверни налево в конце улицы."},
+        {"es": "Está enfrente del banco, detrás del quiosco.", "ru": "Это напротив банка, за киоском."}
       ]
     }
   ]

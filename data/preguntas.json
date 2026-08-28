@@ -1,12 +1,12 @@
 {
   "id": "preguntas",
   "title": "Вопросы: спрашивать и понимать",
-  "subtitle": "Главные вопросительные слова и типичные вопросы в поездке",
+  "subtitle": "Главные вопросительные слова и типичные вопросы в Испании",
   "lessons": [
     {
       "id": "preguntas-1",
       "title": "Восемь вопросительных слов",
-      "note": "В вопросах обязательно пишутся начальные ¿ и ударения: qué, cómo, dónde. Запомните не перевод по одному слову, а короткие готовые вопросы.",
+      "note": "В вопросах обязательны начальный знак ¿ и ударение: qué, cómo, dónde. Учите не отдельные слова, а короткие готовые вопросы на tú — так вы спросите почти обо всём.",
       "vocab": [
         {
           "es": "qué",
@@ -43,12 +43,12 @@
       ],
       "phrases": [
         {
-          "es": "¿Qué es esto, por favor?",
-          "ru": "Что это, пожалуйста?"
+          "es": "¿Qué es esto?",
+          "ru": "Что это?"
         },
         {
-          "es": "¿Quién es esa señora?",
-          "ru": "Кто эта сеньора?"
+          "es": "¿Quién es ese señor?",
+          "ru": "Кто этот мужчина?"
         },
         {
           "es": "¿Dónde está el museo?",
@@ -63,12 +63,12 @@
           "ru": "Как мне добраться до центра?"
         },
         {
-          "es": "¿Cuánto cuesta este jugo?",
-          "ru": "Сколько стоит этот сок?"
+          "es": "¿Cuánto cuesta un zumo de naranja?",
+          "ru": "Сколько стоит апельсиновый сок?"
         },
         {
-          "es": "¿Cuál es su dirección?",
-          "ru": "Какой у вас адрес?"
+          "es": "¿Cuál es tu móvil?",
+          "ru": "Какой у тебя номер телефона?"
         },
         {
           "es": "¿Por qué está cerrado hoy?",
@@ -78,8 +78,8 @@
     },
     {
       "id": "preguntas-2",
-      "title": "Цена, расстояние и где есть",
-      "note": "Для цены обычно спрашивают ¿Cuánto cuesta…? или ¿Cuál es el precio? Queda lejos означает «находится далеко» и часто звучит в ответах о маршруте.",
+      "title": "Цена, деньги и сдача",
+      "note": "Цены в Испании называют в евро и céntimos: son doce con cincuenta — «двенадцать пятьдесят». Сдачу называют la vuelta, а мелочь — el suelto; la pasta — разговорное «деньги».",
       "vocab": [
         {
           "es": "costar",
@@ -90,69 +90,71 @@
           "ru": "цена"
         },
         {
-          "es": "barato",
-          "ru": "дешёвый"
+          "es": "el euro",
+          "ru": "евро"
         },
         {
-          "es": "caro",
-          "ru": "дорогой"
+          "es": "el céntimo",
+          "ru": "цент"
         },
         {
-          "es": "la distancia",
-          "ru": "расстояние"
+          "es": "la vuelta",
+          "ru": "сдача",
+          "hint": "в Испании: ¿me das la vuelta?"
         },
         {
-          "es": "quedar",
-          "ru": "находиться, оставаться"
+          "es": "el suelto",
+          "ru": "мелочь"
         },
         {
-          "es": "el lugar",
-          "ru": "место"
+          "es": "el dinero",
+          "ru": "деньги",
+          "hint": "разговорно — la pasta"
         },
         {
-          "es": "recomendar",
-          "ru": "рекомендовать"
+          "es": "gratis",
+          "ru": "бесплатно"
         }
       ],
       "phrases": [
         {
-          "es": "¿Cuánto cuesta este menú?",
-          "ru": "Сколько стоит это меню?"
+          "es": "¿Cuánto cuesta esto?",
+          "ru": "Сколько это стоит?"
         },
         {
-          "es": "¿Cuál es el precio?",
-          "ru": "Какая цена?"
+          "es": "Son doce euros con cincuenta.",
+          "ru": "Двенадцать евро пятьдесят."
         },
         {
-          "es": "¿Está muy caro?",
-          "ru": "Это очень дорого?"
+          "es": "¿Cuál es el precio del menú?",
+          "ru": "Какая цена комплексного обеда?"
         },
         {
-          "es": "¿Hay algo barato cerca?",
-          "ru": "Есть рядом что-нибудь недорогое?"
+          "es": "¿Me das la vuelta, por favor?",
+          "ru": "Дашь мне сдачу, пожалуйста?"
         },
         {
-          "es": "¿Dónde hay un cajero?",
-          "ru": "Где есть банкомат?"
+          "es": "No tengo suelto, lo siento.",
+          "ru": "У меня нет мелочи, извини."
         },
         {
-          "es": "¿Queda lejos el hotel?",
-          "ru": "Отель далеко?"
+          "es": "Solo llevo dinero en efectivo.",
+          "ru": "У меня с собой только наличные."
         },
         {
-          "es": "¿Cuánta distancia hay?",
-          "ru": "Какое расстояние?"
+          "es": "¿La entrada es gratis hoy?",
+          "ru": "Вход сегодня бесплатный?"
         },
         {
-          "es": "¿Qué lugar recomienda usted?",
-          "ru": "Какое место вы рекомендуете?"
+          "es": "Cuesta dos euros treinta.",
+          "ru": "Стоит два евро тридцать."
         }
       ]
     },
     {
       "id": "preguntas-3",
       "title": "Есть ли в наличии",
-      "note": "¿Tiene…? — вопрос к сотруднику: «у вас есть?». ¿Hay…? спрашивает, имеется ли что-то вообще; оба варианта постоянно нужны в кафе, отеле и магазине.",
+      "note": "¿Tienes…? спрашивает у человека за стойкой, ¿hay…? — есть ли что-то вообще. Если в заведении несколько сотрудников, вы услышите и ¿tenéis…? — это то же самое, но к «вам всем».",
       "vocab": [
         {
           "es": "tener",
@@ -160,11 +162,12 @@
         },
         {
           "es": "haber",
-          "ru": "иметься, быть"
+          "ru": "иметься, быть",
+          "hint": "формы hay и no hay"
         },
         {
-          "es": "disponible",
-          "ru": "свободный, доступный"
+          "es": "libre",
+          "ru": "свободный"
         },
         {
           "es": "ofrecer",
@@ -179,53 +182,53 @@
           "ru": "вариант"
         },
         {
-          "es": "el cambio",
-          "ru": "сдача"
-        },
-        {
           "es": "la reserva",
           "ru": "бронь"
+        },
+        {
+          "es": "la mesa",
+          "ru": "столик, стол"
         }
       ],
       "phrases": [
         {
-          "es": "¿Tiene cambio, por favor?",
-          "ru": "У вас есть сдача, пожалуйста?"
+          "es": "¿Tienes cambio de veinte?",
+          "ru": "У тебя есть сдача с двадцати?"
         },
         {
-          "es": "¿Hay una mesa disponible?",
+          "es": "¿Hay una mesa libre?",
           "ru": "Есть свободный столик?"
         },
         {
-          "es": "¿Tiene alguna opción vegetariana?",
+          "es": "¿Tenéis alguna opción vegetariana?",
           "ru": "У вас есть вегетарианский вариант?"
         },
         {
-          "es": "¿Hay una reserva para mañana?",
-          "ru": "Есть бронь на завтра?"
+          "es": "Tengo una reserva para dos.",
+          "ru": "У меня бронь на двоих."
         },
         {
-          "es": "¿Ofrece desayuno aquí?",
+          "es": "¿Aquí ofrecen desayuno?",
           "ru": "Здесь предлагают завтрак?"
         },
         {
-          "es": "¿Vende agua sin gas?",
+          "es": "¿Vendéis agua sin gas?",
           "ru": "Вы продаёте воду без газа?"
         },
         {
-          "es": "¿Todavía hay habitaciones?",
-          "ru": "Номера ещё есть?"
+          "es": "¿Todavía hay sitio dentro?",
+          "ru": "Внутри ещё есть место?"
         },
         {
-          "es": "¿Tiene otra opción?",
-          "ru": "У вас есть другой вариант?"
+          "es": "¿Tienes otra opción más barata?",
+          "ru": "Есть вариант подешевле?"
         }
       ]
     },
     {
       "id": "preguntas-4",
       "title": "Можно ли",
-      "note": "¿Se puede…? — нейтральное «можно ли здесь». ¿Puedo…? — «могу ли я» о своём действии; оба вопроса звучат естественно и вежливо.",
+      "note": "¿Se puede…? — нейтральное «можно ли здесь», ¿puedo…? — «могу ли я». Фотографии в Испании hacer fotos, а не tomar; и глагол coger («брать») здесь абсолютно нормальный.",
       "vocab": [
         {
           "es": "pagar",
@@ -240,9 +243,9 @@
           "ru": "пользоваться"
         },
         {
-          "es": "tomar",
-          "ru": "брать, делать",
-          "hint": "в Латинской Америке: tomar fotos — делать фотографии"
+          "es": "hacer",
+          "ru": "делать",
+          "hint": "hacer fotos — фотографировать"
         },
         {
           "es": "esperar",
@@ -254,11 +257,12 @@
         },
         {
           "es": "probar",
-          "ru": "примерять, пробовать"
+          "ru": "пробовать, примерять"
         },
         {
-          "es": "reservar",
-          "ru": "бронировать"
+          "es": "coger",
+          "ru": "брать, взять",
+          "hint": "в Испании обычное слово, в Латинской Америке грубое"
         }
       ],
       "phrases": [
@@ -267,105 +271,105 @@
           "ru": "Можно заплатить картой?"
         },
         {
-          "es": "¿Puedo entrar ahora?",
-          "ru": "Я могу войти сейчас?"
+          "es": "¿Puedo entrar ya?",
+          "ru": "Я могу уже войти?"
         },
         {
           "es": "¿Se puede usar el baño?",
           "ru": "Можно воспользоваться туалетом?"
         },
         {
-          "es": "¿Puedo tomar fotos aquí?",
-          "ru": "Я могу делать фотографии здесь?"
+          "es": "¿Puedo hacer fotos aquí?",
+          "ru": "Можно здесь фотографировать?"
         },
         {
-          "es": "¿Se puede esperar afuera?",
-          "ru": "Можно подождать снаружи?"
+          "es": "¿Puedo coger uno?",
+          "ru": "Можно взять один?"
+        },
+        {
+          "es": "¿Se puede esperar dentro?",
+          "ru": "Можно подождать внутри?"
         },
         {
           "es": "¿Puedo pasar, por favor?",
           "ru": "Можно пройти, пожалуйста?"
         },
         {
-          "es": "¿Se puede probar esto?",
-          "ru": "Можно это примерить?"
-        },
-        {
-          "es": "¿Puedo reservar para mañana?",
-          "ru": "Я могу забронировать на завтра?"
+          "es": "¿Se puede probar el queso?",
+          "ru": "Можно попробовать сыр?"
         }
       ]
     },
     {
       "id": "preguntas-5",
       "title": "Вопросы, которые задают вам",
-      "note": "Эти вопросы часто звучат в кафе, отеле и при знакомстве. Отвечайте коротко: Soy de Rusia, somos dos, sí или no; попросите повторить, если не поняли.",
+      "note": "Эти вопросы звучат в баре, магазине и при знакомстве. Если вы не один, к вам обратятся на vosotros: ¿sois dos?, ¿pagáis juntos?, ¿queréis algo de beber? Отвечайте коротко: somos dos, sí, no, vale.",
       "vocab": [
         {
-          "es": "el origen",
-          "ru": "происхождение, откуда человек"
+          "es": "¿de dónde eres?",
+          "ru": "откуда ты?"
         },
         {
-          "es": "la persona",
-          "ru": "человек, персона"
+          "es": "¿cómo te llamas?",
+          "ru": "как тебя зовут?"
         },
         {
-          "es": "la primera vez",
-          "ru": "первый раз"
+          "es": "¿sois dos?",
+          "ru": "вас двое?"
         },
         {
-          "es": "adicional",
-          "ru": "дополнительный"
+          "es": "¿algo más?",
+          "ru": "что-нибудь ещё?"
         },
         {
-          "es": "solo",
-          "ru": "один, в одиночку"
+          "es": "¿va todo bien?",
+          "ru": "всё в порядке?"
         },
         {
-          "es": "acompañado",
-          "ru": "с кем-то, в сопровождении"
+          "es": "¿es tu primera vez?",
+          "ru": "ты здесь впервые?"
         },
         {
-          "es": "confirmar",
-          "ru": "подтверждать"
+          "es": "¿pagáis juntos?",
+          "ru": "платите вместе?"
         },
         {
-          "es": "la información",
-          "ru": "информация"
+          "es": "¿queréis algo de beber?",
+          "ru": "хотите что-нибудь выпить?"
         }
       ],
       "phrases": [
         {
-          "es": "¿De dónde es usted?",
-          "ru": "Вы откуда?"
+          "es": "¿De dónde eres?",
+          "ru": "Откуда ты?"
         },
         {
-          "es": "¿Cómo se llama usted?",
-          "ru": "Как вас зовут?"
+          "es": "¿Cómo te llamas?",
+          "ru": "Как тебя зовут?"
         },
         {
-          "es": "¿Cuántos son ustedes?",
-          "ru": "Сколько вас?"
+          "es": "¿Sois dos o tres?",
+          "ru": "Вас двое или трое?"
         },
         {
-          "es": "¿Es su primera vez aquí?",
-          "ru": "Вы здесь впервые?"
+          "es": "¿Algo más o cobro ya?",
+          "ru": "Что-нибудь ещё или уже посчитать?"
         },
         {
-          "es": "¿Algo más para usted?",
-          "ru": "Что-нибудь ещё для вас?"
+          "es": "¿Va todo bien por aquí?",
+          "ru": "Здесь всё в порядке?"
         },
         {
-          "es": "¿Todo bien por aquí?",
-          "ru": "Всё в порядке?"
+          "es": "¿Es tu primera vez en Madrid?",
+          "ru": "Ты в Мадриде впервые?"
         },
         {
-          "es": "¿Viene solo o acompañado?",
-          "ru": "Вы пришли один или с кем-то?"
+          "es": "¿Pagáis juntos o separado?",
+          "ru": "Платите вместе или раздельно?"
         },
         {
-          "es": "¿Puede confirmar la información?",
-          "ru": "Вы можете подтвердить информацию?"
+          "es": "¿Queréis algo de beber?",
+          "ru": "Хотите что-нибудь выпить?"
         }
       ]
     }

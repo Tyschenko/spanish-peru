@@ -1,7 +1,7 @@
 /* Offline-first: всё приложение и курс кладём в кэш при первой установке.
    Стратегия — cache-first, с тихим обновлением в фоне. */
 
-const VERSION = 'ruta-peru-v2';
+const VERSION = 'ruta-n-v3';
 const ASSETS = [
   './',
   './index.html',

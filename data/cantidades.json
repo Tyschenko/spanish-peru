@@ -1,129 +1,400 @@
 {
   "id": "cantidades",
   "title": "Количество, размер, порции",
-  "subtitle": "Как заказать нужную порцию, выбрать размер и посчитать вещи",
+  "subtitle": "Как заказать caña и ración, попросить чуть больше и выбрать размер",
   "lessons": [
     {
       "id": "cantidades-1",
-      "title": "Много, мало и ещё",
-      "note": "В кафе эти слова помогают изменить заказ без длинных объяснений. Algo más — обычный вопрос продавца или официанта: «что-нибудь ещё?».",
+      "title": "Много, мало и ещё немного",
+      "note": "Этими словами меняешь заказ без долгих объяснений. ¿Algo más? — стандартный вопрос продавца и официанта, ответ обычно Nada más, gracias.",
       "vocab": [
-        {"es": "mucho", "ru": "много"},
-        {"es": "poco", "ru": "мало"},
-        {"es": "un poco", "ru": "немного"},
-        {"es": "bastante", "ru": "достаточно, довольно много"},
-        {"es": "más", "ru": "больше, ещё"},
-        {"es": "menos", "ru": "меньше"},
-        {"es": "otro", "ru": "другой, ещё один"},
-        {"es": "nada", "ru": "ничего"}
+        {
+          "es": "mucho",
+          "ru": "много"
+        },
+        {
+          "es": "poco",
+          "ru": "мало"
+        },
+        {
+          "es": "un poco",
+          "ru": "немного"
+        },
+        {
+          "es": "un poco más",
+          "ru": "ещё немного"
+        },
+        {
+          "es": "demasiado",
+          "ru": "слишком много"
+        },
+        {
+          "es": "bastante",
+          "ru": "довольно много, вполне достаточно"
+        },
+        {
+          "es": "menos",
+          "ru": "меньше"
+        },
+        {
+          "es": "otro",
+          "ru": "другой, ещё один"
+        },
+        {
+          "es": "nada",
+          "ru": "ничего"
+        },
+        {
+          "es": "¿algo más?",
+          "ru": "что-нибудь ещё?",
+          "hint": "это спросят тебе"
+        }
       ],
       "phrases": [
-        {"es": "¿Quiere mucho o poco hielo?", "ru": "Вам много или мало льда?"},
-        {"es": "Solo un poco, por favor.", "ru": "Совсем немного, пожалуйста."},
-        {"es": "Con bastante limón, por favor.", "ru": "С достаточным количеством лимона, пожалуйста."},
-        {"es": "Necesito más, por favor.", "ru": "Мне нужно ещё, пожалуйста."},
-        {"es": "Necesito menos hielo.", "ru": "Мне нужно меньше льда."},
-        {"es": "Otro jugo, por favor.", "ru": "Ещё один сок, пожалуйста."},
-        {"es": "Ya no quiero nada.", "ru": "Больше ничего не хочу."}
+        {
+          "es": "¿Con mucho hielo o poco?",
+          "ru": "Со льдом или почти без?"
+        },
+        {
+          "es": "Solo un poco, gracias.",
+          "ru": "Совсем немного, спасибо."
+        },
+        {
+          "es": "¿Me pones un poco más?",
+          "ru": "Подлей ещё немного?"
+        },
+        {
+          "es": "Es demasiado para mí.",
+          "ru": "Для меня это слишком много."
+        },
+        {
+          "es": "Con menos sal, por favor.",
+          "ru": "Поменьше соли, пожалуйста."
+        },
+        {
+          "es": "¿Algo más?",
+          "ru": "Что-нибудь ещё?"
+        },
+        {
+          "es": "Nada más, gracias.",
+          "ru": "Больше ничего, спасибо."
+        },
+        {
+          "es": "Otra, por favor, bastante fría.",
+          "ru": "Ещё одну, пожалуйста, похолоднее."
+        }
       ]
     },
     {
       "id": "cantidades-2",
-      "title": "Порции и упаковки",
-      "note": "В магазине и кафе количество часто называют вместе с упаковкой. Medio kilo особенно полезно на рынке или в отделе фруктов.",
+      "title": "В баре: caña, tapa, ración",
+      "note": "Una caña — маленькое разливное пиво, к нему часто приносят tapa. Ración — большая порция на компанию, media ración — половина; pincho — маленькая порция на хлебе.",
       "vocab": [
-        {"es": "una botella", "ru": "бутылка"},
-        {"es": "un vaso", "ru": "стакан"},
-        {"es": "una taza", "ru": "чашка"},
-        {"es": "un plato", "ru": "тарелка, блюдо"},
-        {"es": "una porción", "ru": "порция"},
-        {"es": "medio kilo", "ru": "полкилограмма"},
-        {"es": "una bolsa", "ru": "пакет, сумка"},
-        {"es": "la lata", "ru": "банка"}
+        {
+          "es": "una caña",
+          "ru": "маленькая кружка разливного пива"
+        },
+        {
+          "es": "una copa",
+          "ru": "бокал (вина)"
+        },
+        {
+          "es": "una botella",
+          "ru": "бутылка"
+        },
+        {
+          "es": "un vaso",
+          "ru": "стакан"
+        },
+        {
+          "es": "una tapa",
+          "ru": "маленькая закуска к напитку"
+        },
+        {
+          "es": "un pincho",
+          "ru": "закуска на кусочке хлеба"
+        },
+        {
+          "es": "una ración",
+          "ru": "большая порция на компанию"
+        },
+        {
+          "es": "media ración",
+          "ru": "половинная порция"
+        },
+        {
+          "es": "la barra",
+          "ru": "барная стойка"
+        },
+        {
+          "es": "compartir",
+          "ru": "делить на всех"
+        }
       ],
       "phrases": [
-        {"es": "Una botella de agua, por favor.", "ru": "Бутылку воды, пожалуйста."},
-        {"es": "Un vaso de jugo, por favor.", "ru": "Стакан сока, пожалуйста."},
-        {"es": "Una taza de café.", "ru": "Чашку кофе."},
-        {"es": "Un plato para compartir.", "ru": "Одно блюдо на двоих."},
-        {"es": "Una porción de torta, por favor.", "ru": "Порцию торта, пожалуйста."},
-        {"es": "Medio kilo de papa.", "ru": "Полкилограмма картофеля."},
-        {"es": "Una bolsa, por favor.", "ru": "Пакет, пожалуйста."},
-        {"es": "Una lata bien fría.", "ru": "Одну очень холодную банку."}
+        {
+          "es": "Dos cañas, por favor.",
+          "ru": "Два пива, пожалуйста."
+        },
+        {
+          "es": "¿Me pones una ración de jamón?",
+          "ru": "Порцию хамона, пожалуйста."
+        },
+        {
+          "es": "Media ración, que somos dos.",
+          "ru": "Половину порции, нас двое."
+        },
+        {
+          "es": "¿La tapa va incluida?",
+          "ru": "Закуска входит в цену?"
+        },
+        {
+          "es": "Un pincho de tortilla, por favor.",
+          "ru": "Один пинчо с тортильей, пожалуйста."
+        },
+        {
+          "es": "Una copa de vino tinto.",
+          "ru": "Бокал красного вина."
+        },
+        {
+          "es": "Un vaso de agua del grifo, gracias.",
+          "ru": "Стакан воды из-под крана, спасибо."
+        },
+        {
+          "es": "Una botella para compartir en la barra.",
+          "ru": "Одну бутылку на всех у стойки."
+        }
       ]
     },
     {
       "id": "cantidades-3",
-      "title": "Размер и посадка",
-      "note": "В магазине начните с ¿Tiene una talla más grande? Queda ajustada означает, что вещь сидит тесно.",
+      "title": "Вес, упаковка, половина",
+      "note": "На рынке и в магазине количество называют вместе с упаковкой или весом. ¿Quieres bolsa? — вопрос на кассе, пакет почти всегда платный.",
       "vocab": [
-        {"es": "grande", "ru": "большой"},
-        {"es": "mediano", "ru": "средний"},
-        {"es": "pequeño", "ru": "маленький"},
-        {"es": "la talla", "ru": "размер одежды"},
-        {"es": "el tamaño", "ru": "размер, габарит"},
-        {"es": "ancho", "ru": "широкий"},
-        {"es": "angosto", "ru": "узкий"},
-        {"es": "ajustado", "ru": "тесный, облегающий"}
+        {
+          "es": "la mitad",
+          "ru": "половина"
+        },
+        {
+          "es": "medio kilo",
+          "ru": "полкило"
+        },
+        {
+          "es": "el gramo",
+          "ru": "грамм"
+        },
+        {
+          "es": "el paquete",
+          "ru": "упаковка, пачка"
+        },
+        {
+          "es": "la lata",
+          "ru": "жестяная банка"
+        },
+        {
+          "es": "la bolsa",
+          "ru": "пакет"
+        },
+        {
+          "es": "pesar",
+          "ru": "взвешивать"
+        },
+        {
+          "es": "entero",
+          "ru": "целый"
+        },
+        {
+          "es": "la docena",
+          "ru": "дюжина"
+        },
+        {
+          "es": "el par",
+          "ru": "пара, парочка"
+        }
       ],
       "phrases": [
-        {"es": "¿Tiene una talla más grande?", "ru": "У вас есть размер побольше?"},
-        {"es": "Quiero el tamaño mediano.", "ru": "Мне нужен средний размер."},
-        {"es": "Esta talla queda ajustada.", "ru": "Этот размер сидит тесно."},
-        {"es": "¿Tiene uno más ancho?", "ru": "У вас есть пошире?"},
-        {"es": "Este me queda pequeño.", "ru": "Мне это мало."},
-        {"es": "Prefiero algo grande.", "ru": "Я предпочитаю что-то большое."},
-        {"es": "El corte es angosto.", "ru": "Крой узкий."}
+        {
+          "es": "Medio kilo de patatas, por favor.",
+          "ru": "Полкило картошки, пожалуйста."
+        },
+        {
+          "es": "Solo la mitad, gracias.",
+          "ru": "Только половину, спасибо."
+        },
+        {
+          "es": "¿Me lo pesas, por favor?",
+          "ru": "Взвесь мне это, пожалуйста."
+        },
+        {
+          "es": "¿Cuántos gramos son?",
+          "ru": "Сколько это граммов?"
+        },
+        {
+          "es": "Un paquete de galletas y una lata.",
+          "ru": "Пачку печенья и одну банку."
+        },
+        {
+          "es": "¿Quieres bolsa?",
+          "ru": "Пакет нужен?"
+        },
+        {
+          "es": "Una docena de huevos, por favor.",
+          "ru": "Дюжину яиц, пожалуйста."
+        },
+        {
+          "es": "Ponme un par, pero enteros.",
+          "ru": "Дай мне пару, но целые."
+        }
       ]
     },
     {
       "id": "cantidades-4",
-      "title": "Сколько штук",
-      "note": "Cuántos меняется на cuántas перед женским словом. Эти фразы пригодятся у продавца, когда вы выбираете несколько одинаковых вещей.",
+      "title": "Размер и как сидит",
+      "note": "Одежда — la talla, обувь — el número. В примерочной скажут ¿Qué talla usas? или ¿Qué número calzas?",
       "vocab": [
-        {"es": "¿cuántos?", "ru": "сколько? (мужской род)"},
-        {"es": "¿cuántas?", "ru": "сколько? (женский род)"},
-        {"es": "ninguno", "ru": "ни одного, никакой"},
-        {"es": "todos", "ru": "все"},
-        {"es": "el paquete", "ru": "упаковка"},
-        {"es": "la unidad", "ru": "штука, единица"},
-        {"es": "el par", "ru": "пара"},
-        {"es": "la docena", "ru": "дюжина"}
+        {
+          "es": "la talla",
+          "ru": "размер одежды"
+        },
+        {
+          "es": "el número",
+          "ru": "размер обуви"
+        },
+        {
+          "es": "el tamaño",
+          "ru": "размер, габарит"
+        },
+        {
+          "es": "grande",
+          "ru": "большой"
+        },
+        {
+          "es": "mediano",
+          "ru": "средний"
+        },
+        {
+          "es": "pequeño",
+          "ru": "маленький"
+        },
+        {
+          "es": "ancho",
+          "ru": "широкий"
+        },
+        {
+          "es": "estrecho",
+          "ru": "узкий"
+        },
+        {
+          "es": "ajustado",
+          "ru": "тесный, в обтяжку"
+        }
       ],
       "phrases": [
-        {"es": "¿Cuántos son en total?", "ru": "Сколько их всего?"},
-        {"es": "¿Cuántas unidades necesita?", "ru": "Сколько штук вам нужно?"},
-        {"es": "Uno de estos, por favor.", "ru": "Один из этих, пожалуйста."},
-        {"es": "Dos de esos, por favor.", "ru": "Два из тех, пожалуйста."},
-        {"es": "No queda ninguno.", "ru": "Ничего не осталось."},
-        {"es": "Los llevo todos.", "ru": "Я возьму все."},
-        {"es": "El paquete trae una docena.", "ru": "В упаковке дюжина."},
-        {"es": "Un par de medias.", "ru": "Пару носков."}
+        {
+          "es": "¿Tienes una talla más grande?",
+          "ru": "Есть размер побольше?"
+        },
+        {
+          "es": "¿Qué número calzas?",
+          "ru": "Какой у тебя размер обуви?"
+        },
+        {
+          "es": "Quiero el tamaño mediano.",
+          "ru": "Мне нужен средний размер."
+        },
+        {
+          "es": "Esta camiseta me queda ajustada.",
+          "ru": "Эта футболка мне тесновата."
+        },
+        {
+          "es": "Me queda pequeño, ¿tienes otro?",
+          "ru": "Мне мало, есть другой?"
+        },
+        {
+          "es": "Es un poco estrecho aquí.",
+          "ru": "Здесь немного узко."
+        },
+        {
+          "es": "¿Lo tienes más ancho?",
+          "ru": "Есть пошире?"
+        }
       ]
     },
     {
       "id": "cantidades-5",
-      "title": "Половина, вес и остаток",
-      "note": "На рынке можно попросить половину или товар на вес. Preguntar por gramos помогает уточнить, сколько продукта получится.",
+      "title": "Сколько вас и сколько штук",
+      "note": "О компании персонал спрашивает на vosotros: ¿Cuántos sois? Cuántos меняется на cuántas перед словом женского рода.",
       "vocab": [
-        {"es": "entero", "ru": "целый"},
-        {"es": "adicional", "ru": "дополнительный"},
-        {"es": "la mitad", "ru": "половина"},
-        {"es": "pesar", "ru": "взвешивать"},
-        {"es": "el gramo", "ru": "грамм"},
-        {"es": "aproximado", "ru": "примерный"},
-        {"es": "sobrar", "ru": "оставаться, быть лишним"},
-        {"es": "faltar", "ru": "не хватать"}
+        {
+          "es": "¿cuántos?",
+          "ru": "сколько? (мужской род)"
+        },
+        {
+          "es": "¿cuántas?",
+          "ru": "сколько? (женский род)"
+        },
+        {
+          "es": "ninguno",
+          "ru": "ни одного"
+        },
+        {
+          "es": "todos",
+          "ru": "все"
+        },
+        {
+          "es": "la unidad",
+          "ru": "штука, единица"
+        },
+        {
+          "es": "suficiente",
+          "ru": "достаточно"
+        },
+        {
+          "es": "sobrar",
+          "ru": "оставаться, быть лишним"
+        },
+        {
+          "es": "faltar",
+          "ru": "не хватать"
+        },
+        {
+          "es": "aproximadamente",
+          "ru": "примерно"
+        }
       ],
       "phrases": [
-        {"es": "Quiero el pollo entero.", "ru": "Я хочу целую курицу."},
-        {"es": "Una porción adicional, por favor.", "ru": "Дополнительную порцию, пожалуйста."},
-        {"es": "Solo la mitad, por favor.", "ru": "Только половину, пожалуйста."},
-        {"es": "¿Puede pesar esta fruta?", "ru": "Вы можете взвесить эти фрукты?"},
-        {"es": "¿Cuántos gramos son?", "ru": "Сколько это граммов?"},
-        {"es": "Es un peso aproximado.", "ru": "Это примерный вес."},
-        {"es": "¿Sobra algo para llevar?", "ru": "Что-то осталось, чтобы забрать с собой?"},
-        {"es": "Falta una bolsa.", "ru": "Не хватает одного пакета."}
+        {
+          "es": "¿Cuántos sois?",
+          "ru": "Сколько вас человек?"
+        },
+        {
+          "es": "¿Cuántas quieres?",
+          "ru": "Сколько тебе штук?"
+        },
+        {
+          "es": "No queda ninguno.",
+          "ru": "Не осталось ни одного."
+        },
+        {
+          "es": "Me los llevo todos.",
+          "ru": "Я беру все."
+        },
+        {
+          "es": "¿Cuánto vale la unidad?",
+          "ru": "Сколько стоит одна штука?"
+        },
+        {
+          "es": "Con esto es suficiente.",
+          "ru": "Этого достаточно."
+        },
+        {
+          "es": "Falta una silla y sobra un plato.",
+          "ru": "Не хватает стула, лишняя тарелка."
+        },
+        {
+          "es": "Somos ocho aproximadamente.",
+          "ru": "Нас примерно восемь."
+        }
       ]
     }
   ]
